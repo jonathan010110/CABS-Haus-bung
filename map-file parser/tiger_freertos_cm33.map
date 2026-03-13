@@ -1,0 +1,2095 @@
+###############################################################################
+#
+# IAR ELF Linker V9.70.1.475/W64 for ARM                  27/Feb/2026  12:54:33
+# Copyright 2007-2025 IAR Systems AB.
+#
+#    Output file  =
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\tiger_freertos_cm33.out
+#    Map file     =
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\list\tiger_freertos_cm33.map
+#    Command line =
+#        -f
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\tiger_freertos_cm33.out.rsp
+#        (C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\board_15934270115374689736.dir\board.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\board_15934270115374689736.dir\clock_config.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\freertos-kernel_2571192866384875837.dir\croutine.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\source_5634686896477721948.dir\display_support.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\freertos-kernel_2571192866384875837.dir\event_groups.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\flash_config_11780879271113353576.dir\flash_config.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\uart_2732247187628865378.dir\fsl_adapter_usart.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\utilities_9832829787270487890.dir\fsl_assert.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_cache.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_clock.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_co5300.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_common.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_common_arm.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_dbi.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_dbi_flexio_smartdma.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_dc_fb_dsi_cmd.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_dc_fb_lcdif.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_dc_fb_ssd1963.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\debug_console_lite_10650399420407185188.dir\fsl_debug_console.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_dma.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_dsp.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_fbdev.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_flexcomm.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_flexio.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_flexio_mculcd.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_flexio_mculcd_smartdma.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_flexspi.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_gpio.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_hx8394.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_i2s_bridge.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_iap.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_inputmux.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_lcdif.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_mipi_dsi.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_mipi_dsi_cmd.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_mipi_dsi_smartdma.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_power.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_reset.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_rm67162.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_rm68191.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_rm68200.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_smartdma.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\rt500_16774158595723956157.dir\fsl_smartdma_fw.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\lcdc_13512233312242673943.dir\fsl_ssd1963.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\str_17904375976831631751.dir\fsl_str.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir\fsl_usart.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir\fsl_video_common.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\board_15934270115374689736.dir\hardware_init.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\MemMang_10380518981446194715.dir\heap_4.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\freertos-kernel_2571192866384875837.dir\list.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\non_secure_6644716396771385663.dir\mpu_wrappers_v2_asm.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\source_5634686896477721948.dir\pin_mux.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\non_secure_6644716396771385663.dir\port.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\non_secure_6644716396771385663.dir\portasm.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\freertos-kernel_2571192866384875837.dir\queue.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\iar_9818710279374767856.dir\startup_MIMXRT595S_cm33.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\freertos-kernel_2571192866384875837.dir\stream_buffer.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\device_14273152114726608622.dir\system_MIMXRT595S_cm33.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\freertos-kernel_2571192866384875837.dir\tasks.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\source_5634686896477721948.dir\tiger_freertos.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\freertos-kernel_2571192866384875837.dir\timers.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLite_14793736289887400244.dir\vg_lite.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\rtos_757591685339757455.dir\vg_lite_hal.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLite_14793736289887400244.dir\vg_lite_image.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLiteKernel_13338039458058586450.dir\vg_lite_kernel.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLite_14793736289887400244.dir\vg_lite_matrix.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\rtos_16310905901155519592.dir\vg_lite_os.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLite_14793736289887400244.dir\vg_lite_path.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLite_14793736289887400244.dir\vg_lite_stroke.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\source_5634686896477721948.dir\vglite_support.o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\source_5634686896477721948.dir\vglite_window.o
+#        --redirect _Printf=_PrintfSmallNoMb --redirect _Scanf=_ScanfSmallNoMb
+#        --no_out_extension -o
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\tiger_freertos_cm33.out
+#        --map
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\list\tiger_freertos_cm33.map
+#        --config
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar/MIMXRT595Sxxxx_cm33_flash.icf
+#        --semihosting --entry Reset_Handler --vfe --text_out locale
+#        --cpu=Cortex-M33.no_se --fpu=VFPv5_sp)
+#        --diagnostics_format=sarif_stdout --dependencies=n
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\tiger_freertos_cm33.out.iar_deps
+#        --dynamic_output
+#        C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\tiger_freertos_cm33.out.iar_dynout
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__Heap_Handler  = Basic
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x800'0400 {  ro section .flash_conf };
+"A1":  place at address 0x800'1000 {  ro section .intvec };
+define block RO {  ro };
+"P1":  place in [from 0x800'1000 to 0x800'117f] |
+                [from 0x800'1180 to 0x81f'ffff] {  block RO };
+"P3":  place in [from 0x2028'0000 to 0x204f'fbff] {
+           section CodeQuickAccess,  section DataQuickAccess };
+define block RW {  rw };
+"P4":  place in [from 0x2028'0000 to 0x204f'fbff] {  block RW };
+define block ZI {  zi };
+"P5":  place in [from 0x2028'0000 to 0x204f'fbff] {  block ZI };
+define block CSTACK with size = 1K, alignment = 8 { };
+"P7":  place in [from 0x204f'fc00 to 0x204f'ffff] {  block CSTACK };
+initialize by copy {
+    rw,  section .textrw,  section CodeQuickAccess,  section DataQuickAccess };
+keep {  section .flash_conf };
+
+No sections matched the following patterns:
+
+  section m_interrupts_ram  in "P2"
+  section m_usb_bdt         in "P8"
+  section m_usb_global      in "P9"
+
+
+  Section                 Kind         Address  Alignment       Size  Object
+  -------                 ----         -------  ---------       ----  ------
+"A0":                                                          0x200
+  .flash_conf             const     0x800'0400          4      0x200  flash_config.o [8]
+                                  - 0x800'0600                 0x200
+
+"A1":                                                          0x168
+  .intvec                 ro code   0x800'1000          4      0x168  startup_MIMXRT595S_cm33.o [10]
+                                  - 0x800'1168                 0x168
+
+"P1":                                                       0x1'17f5
+  RO                                0x800'1180              0x1'17f5  <Block>
+    .rodata               const     0x800'1180          8       0x28  display_support.o [16]
+    .rodata               const     0x800'11a8          8       0x20  fsl_dc_fb_lcdif.o [20]
+    .crp                  ro code   0x800'11c8          4        0x4  startup_MIMXRT595S_cm33.o [10]
+    .rodata               const     0x800'11cc          4        0x8  board.o [4]
+    .rodata               const     0x800'11d4          4        0x4  board.o [4]
+    .rodata               const     0x800'11d8          4       0x20  board.o [4]
+    .rodata               const     0x800'11f8          4      0x100  board.o [4]
+    .rodata               const     0x800'12f8          4       0x10  clock_config.o [4]
+    .rodata               const     0x800'1308          4       0x10  clock_config.o [4]
+    .rodata               const     0x800'1318          4       0x50  display_support.o [16]
+    .rodata               const     0x800'1368          4        0xc  display_support.o [16]
+    .rodata               const     0x800'1374          4       0x1c  display_support.o [16]
+    .rodata               const     0x800'1390          4        0xc  display_support.o [16]
+    .rodata               const     0x800'139c          4       0x14  display_support.o [16]
+    .rodata               const     0x800'13b0          4        0x8  fsl_adapter_usart.o [18]
+    .rodata               const     0x800'13b8          4       0x4c  fsl_adapter_usart.o [18]
+    .rodata               const     0x800'1404          4        0x8  fsl_adapter_usart.o [18]
+    .rodata               const     0x800'140c          4       0x48  fsl_adapter_usart.o [18]
+    .rodata               const     0x800'1454          4       0x28  fsl_adapter_usart.o [18]
+    .rodata               const     0x800'147c          4        0x8  fsl_adapter_usart.o [18]
+    .rodata               const     0x800'1484          4        0x8  fsl_adapter_usart.o [18]
+    .rodata               const     0x800'148c          4       0x38  fsl_adapter_usart.o [18]
+    .rodata               const     0x800'14c4          4       0x2c  fsl_assert.o [19]
+    .rodata               const     0x800'14f0          4       0x50  fsl_cache.o [7]
+    .rodata               const     0x800'1540          4       0x48  fsl_cache.o [7]
+    .rodata               const     0x800'1588          4       0x50  fsl_cache.o [7]
+    .rodata               const     0x800'15d8          4       0x34  fsl_cache.o [7]
+    .rodata               const     0x800'160c          4        0x8  fsl_cache.o [7]
+    .rodata               const     0x800'1614          4        0x4  fsl_cache.o [7]
+    .rodata               const     0x800'1618          4       0x50  fsl_clock.o [7]
+    .rodata               const     0x800'1668          4        0xc  fsl_clock.o [7]
+    .rodata               const     0x800'1674          4        0xc  fsl_clock.o [7]
+    .rodata               const     0x800'1680          4        0xc  fsl_clock.o [7]
+    .rodata               const     0x800'168c          4       0x18  fsl_clock.o [7]
+    .rodata               const     0x800'16a4          4       0x54  fsl_common_arm.o [7]
+    .rodata               const     0x800'16f8          4       0x18  fsl_common_arm.o [7]
+    .rodata               const     0x800'1710          4       0x20  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'1730          4       0x50  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'1780          4        0xc  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'178c          4       0x5c  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'17e8          4       0x18  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'1800          4       0x18  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'1818          4       0x24  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'183c          4       0x24  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'1860          4       0x24  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'1884          4       0x3c  fsl_dma.o [7]
+    .rodata               const     0x800'18c0          4       0x4c  fsl_dma.o [7]
+    .rodata               const     0x800'190c          4        0x8  fsl_dma.o [7]
+    .rodata               const     0x800'1914          4        0xc  fsl_fbdev.o [20]
+    .rodata               const     0x800'1920          4       0x54  fsl_fbdev.o [20]
+    .rodata               const     0x800'1974          4       0x50  fsl_flexcomm.o [7]
+    .rodata               const     0x800'19c4          4       0x14  fsl_flexcomm.o [7]
+    .rodata               const     0x800'19d8          4       0x54  fsl_flexcomm.o [7]
+    .rodata               const     0x800'1a2c          4       0x24  fsl_flexcomm.o [7]
+    .rodata               const     0x800'1a50          4       0x44  fsl_flexcomm.o [7]
+    .rodata               const     0x800'1a94          4       0x24  fsl_flexcomm.o [7]
+    .rodata               const     0x800'1ab8          4       0x24  fsl_flexcomm.o [7]
+    .rodata               const     0x800'1adc          4       0x50  fsl_flexspi.o [7]
+    .rodata               const     0x800'1b2c          4        0xc  fsl_flexspi.o [7]
+    .rodata               const     0x800'1b38          4       0x50  fsl_flexspi.o [7]
+    .rodata               const     0x800'1b88          4        0x8  fsl_flexspi.o [7]
+    .rodata               const     0x800'1b90          4        0x8  fsl_flexspi.o [7]
+    .rodata               const     0x800'1b98          4       0x44  fsl_flexspi.o [7]
+    .rodata               const     0x800'1bdc          4       0x98  fsl_flexspi.o [7]
+    .rodata               const     0x800'1c74          4       0x18  fsl_flexspi.o [7]
+    .rodata               const     0x800'1c8c          4        0x8  fsl_flexspi.o [7]
+    .rodata               const     0x800'1c94          4        0x4  fsl_flexspi.o [7]
+    .rodata               const     0x800'1c98          4       0x50  fsl_gpio.o [7]
+    .rodata               const     0x800'1ce8          4       0x40  fsl_gpio.o [7]
+    .rodata               const     0x800'1d28          4       0x50  fsl_gpio.o [7]
+    .rodata               const     0x800'1d78          4       0x10  fsl_gpio.o [7]
+    .rodata               const     0x800'1d88          4       0x10  fsl_gpio.o [7]
+    .rodata               const     0x800'1d98          4        0xc  fsl_hx8394.o [20]
+    .rodata               const     0x800'1da4          4        0x8  fsl_hx8394.o [20]
+    .rodata               const     0x800'1dac          4       0x18  fsl_hx8394.o [20]
+    .rodata               const     0x800'1dc4          4       0x24  fsl_hx8394.o [20]
+    .rodata               const     0x800'1de8          4       0x30  fsl_hx8394.o [20]
+    .rodata               const     0x800'1e18          4       0x30  fsl_hx8394.o [20]
+    .rodata               const     0x800'1e48          4        0x4  fsl_hx8394.o [20]
+    .rodata               const     0x800'1e4c          4       0x3c  fsl_hx8394.o [20]
+    .rodata               const     0x800'1e88          4        0x4  fsl_hx8394.o [20]
+    .rodata               const     0x800'1e8c          4       0x10  fsl_hx8394.o [20]
+    .rodata               const     0x800'1e9c          4        0x8  fsl_hx8394.o [20]
+    .rodata               const     0x800'1ea4          4        0x8  fsl_hx8394.o [20]
+    .rodata               const     0x800'1eac          4       0x10  fsl_hx8394.o [20]
+    .rodata               const     0x800'1ebc          4       0xa8  fsl_hx8394.o [20]
+    .rodata               const     0x800'1f64          4        0x4  fsl_hx8394.o [20]
+    .rodata               const     0x800'1f68          4       0x50  fsl_lcdif.o [7]
+    .rodata               const     0x800'1fb8          4       0x40  fsl_lcdif.o [7]
+    .rodata               const     0x800'1ff8          4       0x50  fsl_lcdif.o [7]
+    .rodata               const     0x800'2048          4        0xc  fsl_lcdif.o [7]
+    .rodata               const     0x800'2054          4        0x4  fsl_lcdif.o [7]
+    .rodata               const     0x800'2058          4       0x50  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'20a8          4       0x3c  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'20e4          4       0x54  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'2138          4        0xc  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'2144          4        0x8  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'214c          4       0x30  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'217c          4       0x30  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'21ac          4       0x28  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'21d4          4       0x2c  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'2200          4       0x28  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'2228          4       0x20  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'2248          4       0x20  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'2268          4       0x20  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'2288          4        0x4  fsl_mipi_dsi.o [7]
+    .rodata               const     0x800'228c          4       0x10  fsl_reset.o [7]
+    .rodata               const     0x800'229c          4       0x50  fsl_reset.o [7]
+    .rodata               const     0x800'22ec          4       0x50  fsl_usart.o [7]
+    .rodata               const     0x800'233c          4       0x38  fsl_usart.o [7]
+    .rodata               const     0x800'2374          4        0xc  fsl_usart.o [7]
+    .rodata               const     0x800'2380          4       0x40  fsl_usart.o [7]
+    .rodata               const     0x800'23c0          4       0x20  fsl_usart.o [7]
+    .rodata               const     0x800'23e0          4       0x70  hardware_init.o [4]
+    .rodata               const     0x800'2450          4        0x4  heap_4.o [1]
+    .rodata               const     0x800'2454          4        0x4  port.o [12]
+    .rodata               const     0x800'2458          4        0x8  tasks.o [9]
+    .rodata               const     0x800'2460          4        0xc  tiger_freertos.o [16]
+    .rodata               const     0x800'246c          4       0x1c  tiger_freertos.o [16]
+    .rodata               const     0x800'2488          4       0x48  tiger_freertos.o [16]
+    .rodata               const     0x800'24d0          4       0x48  tiger_freertos.o [16]
+    .rodata               const     0x800'2518          4       0x38  tiger_freertos.o [16]
+    .rodata               const     0x800'2550          4       0x40  tiger_freertos.o [16]
+    .rodata               const     0x800'2590          4       0x24  tiger_freertos.o [16]
+    .rodata               const     0x800'25b4          4       0x24  tiger_freertos.o [16]
+    .rodata               const     0x800'25d8          4       0x20  tiger_freertos.o [16]
+    .rodata               const     0x800'25f8          4       0x38  tiger_freertos.o [16]
+    .rodata               const     0x800'2630          4       0x24  tiger_freertos.o [16]
+    .rodata               const     0x800'2654          4        0x8  timers.o [9]
+    .rodata               const     0x800'265c          4        0x8  timers.o [9]
+    .rodata               const     0x800'2664          4       0x68  vg_lite.o [3]
+    .rodata               const     0x800'26cc          4       0x54  vg_lite.o [3]
+    .rodata               const     0x800'2720          4       0x40  vg_lite.o [3]
+    .rodata               const     0x800'2760          4       0x28  vg_lite.o [3]
+    .rodata               const     0x800'2788          4       0x24  vg_lite.o [3]
+    .rodata               const     0x800'27ac          4       0x1c  vg_lite.o [3]
+    .rodata               const     0x800'27c8          4       0x1c  vg_lite.o [3]
+    .rodata               const     0x800'27e4          4       0x14  vg_lite.o [3]
+    .rodata               const     0x800'27f8          4       0x10  vg_lite.o [3]
+    .rodata               const     0x800'2808          4       0x24  vg_lite.o [3]
+    .rodata               const     0x800'282c          4       0x14  vg_lite.o [3]
+    .rodata               const     0x800'2840          4       0x20  vg_lite.o [3]
+    .rodata               const     0x800'2860          4       0x24  vg_lite.o [3]
+    .rodata               const     0x800'2884          4       0x10  vg_lite.o [3]
+    .rodata               const     0x800'2894          4        0xc  vg_lite.o [3]
+    .rodata               const     0x800'28a0          4        0x8  vg_lite.o [3]
+    .rodata               const     0x800'28a8          4        0x8  vg_lite.o [3]
+    .rodata               const     0x800'28b0          4       0x10  vg_lite.o [3]
+    .rodata               const     0x800'28c0          4       0x10  vg_lite.o [3]
+    .rodata               const     0x800'28d0          4        0x8  vg_lite.o [3]
+    .rodata               const     0x800'28d8          4        0x8  vg_lite.o [3]
+    .rodata               const     0x800'28e0          4       0x10  vg_lite_hal.o [15]
+    .rodata               const     0x800'28f0          4       0x1c  vg_lite_hal.o [15]
+    .rodata               const     0x800'290c          4       0x18  vg_lite_hal.o [15]
+    .rodata               const     0x800'2924          4       0x14  vg_lite_hal.o [15]
+    .rodata               const     0x800'2938          4       0x10  vg_lite_hal.o [15]
+    .rodata               const     0x800'2948          4       0x1c  vg_lite_hal.o [15]
+    .rodata               const     0x800'2964          4       0x14  vg_lite_hal.o [15]
+    .rodata               const     0x800'2978          4       0x14  vg_lite_hal.o [15]
+    .rodata               const     0x800'298c          4       0x18  vg_lite_hal.o [15]
+    .rodata               const     0x800'29a4          4       0x14  vg_lite_hal.o [15]
+    .rodata               const     0x800'29b8          4       0x18  vg_lite_hal.o [15]
+    .rodata               const     0x800'29d0          4       0x20  vg_lite_hal.o [15]
+    .rodata               const     0x800'29f0          4       0x1c  vg_lite_hal.o [15]
+    .rodata               const     0x800'2a0c          4        0xc  vg_lite_kernel.o [2]
+    .rodata               const     0x800'2a18          4       0x24  vg_lite_kernel.o [2]
+    .rodata               const     0x800'2a3c          4       0x20  vg_lite_kernel.o [2]
+    .rodata               const     0x800'2a5c          4        0xc  vg_lite_kernel.o [2]
+    .rodata               const     0x800'2a68          4       0x1c  vg_lite_kernel.o [2]
+    .rodata               const     0x800'2a84          4       0x14  vg_lite_kernel.o [2]
+    .rodata               const     0x800'2a98          4       0x18  vg_lite_matrix.o [3]
+    .rodata               const     0x800'2ab0          4       0x1c  vg_lite_matrix.o [3]
+    .rodata               const     0x800'2acc          4       0x18  vg_lite_matrix.o [3]
+    .rodata               const     0x800'2ae4          4       0x18  vg_lite_matrix.o [3]
+    .rodata               const     0x800'2afc          4       0x30  vg_lite_matrix.o [3]
+    .rodata               const     0x800'2b2c          4       0x30  vg_lite_matrix.o [3]
+    .rodata               const     0x800'2b5c          4       0x30  vg_lite_matrix.o [3]
+    .rodata               const     0x800'2b8c          4       0x24  vg_lite_path.o [3]
+    .rodata               const     0x800'2bb0          4       0x34  vg_lite_path.o [3]
+    .rodata               const     0x800'2be4          4       0x50  vglite_support.o [16]
+    .rodata               const     0x800'2c34          4        0xc  vglite_window.o [16]
+    .rodata               const     0x800'2c40          4       0x70  vglite_window.o [16]
+    .rodata               const     0x800'2cb0          4        0x8  vglite_window.o [16]
+    Veneer                ro code   0x800'2cb8          4        0x8  - Linker created -
+    .text                 ro code   0x800'2cc0          4      0x2b0  board.o [4]
+    .text                 ro code   0x800'2f70          4      0xf9c  fsl_clock.o [7]
+    .text                 ro code   0x800'3f0c          4       0xbc  fsl_debug_console.o [5]
+    .text                 ro code   0x800'3fc8          4      0xaa4  fsl_flexspi.o [7]
+    .text                 ro code   0x800'4a6c          4       0xa6  ABImemcpy.o [23]
+    .rodata               const     0x800'4b12          2        0x2  display_support.o [16]
+    .text                 ro code   0x800'4b14          4       0x80  fsl_power.o [7]
+    .text                 ro code   0x800'4b94          4      0x19e  fsl_reset.o [7]
+    .rodata               const     0x800'4d32          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'4d34          4       0x66  ABImemset.o [23]
+    .rodata               const     0x800'4d9a          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'4d9c          4      0x170  fsl_cache.o [7]
+    .text                 ro code   0x800'4f0c          4       0x34  fsl_assert.o [19]
+    .text                 ro code   0x800'4f40          4      0x230  I64DivMod.o [23]
+    .text                 ro code   0x800'5170          4       0x68  fsl_common_arm.o [7]
+    .text                 ro code   0x800'51d8          4      0x218  fsl_adapter_usart.o [18]
+    .text                 ro code   0x800'53f0          4       0x28  printf.o [21]
+    .text                 ro code   0x800'5418          2        0x6  fsl_assert.o [19]
+    .rodata               const     0x800'541e          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'5420          4        0x2  I64DivZer.o [23]
+    .rodata               const     0x800'5422          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'5424          4      0x428  fsl_usart.o [7]
+    .text                 ro code   0x800'584c          4      0x4f1  xprintfsmall_nomb.o [21]
+    .rodata               const     0x800'5d3e          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'5d40          4      0x5d8  fsl_flexcomm.o [7]
+    .text                 ro code   0x800'6318          4       0x16  strchr.o [23]
+    .rodata               const     0x800'632e          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'6330          4       0x40  xfail_s.o [21]
+    .text                 ro code   0x800'6370          4       0x36  strlen.o [23]
+    .rodata               const     0x800'63a6          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'63a8          4       0x58  memchr.o [23]
+    .text                 ro code   0x800'6400          2        0x6  abort.o [21]
+    .rodata               const     0x800'6406          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'6408          4       0x14  exit.o [24]
+    .text                 ro code   0x800'641c          4      0x110  clock_config.o [4]
+    .text                 ro code   0x800'652c          4      0x34e  display_support.o [16]
+    .rodata               const     0x800'687a          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'687c          4      0xa14  fsl_mipi_dsi.o [7]
+    .text                 ro code   0x800'7290          4      0x13c  fsl_gpio.o [7]
+    .text                 ro code   0x800'73cc          4      0x138  fsl_hx8394.o [20]
+    .text                 ro code   0x800'7504          4      0x492  fsl_dc_fb_lcdif.o [20]
+    .rodata               const     0x800'7996          2        0x2  fsl_hx8394.o [20]
+    .text                 ro code   0x800'7998          4       0x70  fsl_video_common.o [20]
+    .text                 ro code   0x800'7a08          2       0xe0  fsl_mipi_dsi_cmd.o [20]
+    .text                 ro code   0x800'7ae8          4      0x3a4  fsl_lcdif.o [7]
+    .text                 ro code   0x800'7e8c          4      0xd18  tasks.o [9]
+    .text                 ro code   0x800'8ba4          4        0x6  ABImemclr4.o [23]
+    .rodata               const     0x800'8baa          2        0x2  fsl_lcdif.o [7]
+    .text                 ro code   0x800'8bac          4      0x314  heap_4.o [1]
+    privileged_functions  ro code   0x800'8ec0          4       0xe4  portasm.o [12]
+    .text                 ro code   0x800'8fa4          2       0x82  list.o [9]
+    .rodata               const     0x800'9026          2        0x2  fsl_lcdif.o [7]
+    .text                 ro code   0x800'9028          4      0x29c  port.o [12]
+    .text                 ro code   0x800'92c4          4      0x37c  timers.o [9]
+    .text                 ro code   0x800'9640          4       0x32  ABImemset48.o [23]
+    .rodata               const     0x800'9672          2        0x2  fsl_mipi_dsi.o [7]
+    .text                 ro code   0x800'9674          4       0x34  port.o [12]
+    .text                 ro code   0x800'96a8          4      0x890  queue.o [9]
+    .text                 ro code   0x800'9f38          4      0x194  fsl_dma.o [7]
+    .text                 ro code   0x800'a0cc          4      0x260  fsl_fbdev.o [20]
+    .text                 ro code   0x800'a32c          4       0x54  fsl_flexio.o [7]
+    .text                 ro code   0x800'a380          4       0x1c  fsl_smartdma.o [7]
+    .text                 ro code   0x800'a39c          4       0x58  hardware_init.o [4]
+    .text                 ro code   0x800'a3f4          2      0x13e  pin_mux.o [16]
+    .rodata               const     0x800'a532          2        0x2  fsl_mipi_dsi.o [7]
+    .text                 ro code   0x800'a534          4       0x34  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a568          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a570          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a578          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a580          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a588          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a590          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a598          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5a0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5a8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5b0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5b8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5c0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5c8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5d0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5d8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5e0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5e8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5f0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a5f8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a600          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a608          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a610          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a618          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a620          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a628          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a630          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a638          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a640          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a648          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a650          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a658          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a660          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a668          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a670          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a678          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a680          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a688          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a690          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a698          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6a0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6a8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6b0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6b8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6c0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6c8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6d0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6d8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6e0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6e8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6f0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a6f8          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a700          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a708          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a710          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a718          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a720          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a728          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a730          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a738          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a740          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a748          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a750          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a758          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a760          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a768          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a770          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a778          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a780          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a788          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a790          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a798          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a7a0          4        0x8  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a7a8          4        0xc  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'a7b4          4      0x340  system_MIMXRT595S_cm33.o [6]
+    .text                 ro code   0x800'aaf4          4       0xe8  system_MIMXRT595S_cm33.o [6]
+    .text                 ro code   0x800'abdc          2        0x2  system_MIMXRT595S_cm33.o [6]
+    .text                 ro code   0x800'abde          2        0x2  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'abe0          4      0x370  tiger_freertos.o [16]
+    .text                 ro code   0x800'af50          4      0x9e8  vg_lite_path.o [3]
+    .text                 ro code   0x800'b938          4     0x1dc0  vg_lite.o [3]
+    .text                 ro code   0x800'd6f8          4      0x2b4  vglite_window.o [16]
+    .text                 ro code   0x800'd9ac          4      0x280  vg_lite_matrix.o [3]
+    .text                 ro code   0x800'dc2c          4      0x1c8  vglite_support.o [16]
+    .text                 ro code   0x800'ddf4          4      0x6f0  vg_lite_kernel.o [2]
+    .text                 ro code   0x800'e4e4          2       0x18  vg_lite_os.o [14]
+    .text                 ro code   0x800'e4fc          4       0x48  FltToDbl.o [22]
+    .text                 ro code   0x800'e544          4      0x1aa  DblMul.o [22]
+    .text                 ro code   0x800'e6ee          2        0x2  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'e6f0          4       0x68  DblToFlt.o [22]
+    .text                 ro code   0x800'e758          4       0x68  memcmp.o [23]
+    .text                 ro code   0x800'e7c0          4       0x20  vglite_window.o [16]
+    .text                 ro code   0x800'e7e0          4      0x214  cos_sin_tan_32.o [22]
+    .text                 ro code   0x800'e9f4          4      0x758  vg_lite_hal.o [15]
+    .text                 ro code   0x800'f14c          4       0x1e  U64Shr.o [23]
+    .text                 ro code   0x800'f16a          2        0x2  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'f16c          4       0x3c  vsnprint.o [21]
+    .text                 ro code   0x800'f1a8          2        0x2  vg_lite_hal.o [15]
+    .text                 ro code   0x800'f1aa          2        0x2  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'f1ac          4       0x1e  cstartup_M.o [23]
+    .text                 ro code   0x800'f1ca          2        0x2  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'f1cc          4       0x22  fpinit_M.o [22]
+    .text                 ro code   0x800'f1ee          2        0x2  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'f1f0          4       0x22  cmain.o [23]
+    .text                 ro code   0x800'f212          2        0x4  low_level_init.o [21]
+    .text                 ro code   0x800'f216          2        0x2  startup_MIMXRT595S_cm33.o [10]
+    .text                 ro code   0x800'f218          4       0x28  data_init.o [23]
+    .text                 ro code   0x800'f240          2        0x4  exit.o [21]
+    .text                 ro code   0x800'f244          4        0x4  cexit.o [23]
+    .text                 ro code   0x800'f248          4        0xa  cexit_2.o [23]
+    .text                 ro code   0x800'f252          2        0x8  fsl_smartdma_fw.o [13]
+    .text                 ro code   0x800'f25a          2       0x16  xprout.o [21]
+    .text                 ro code   0x800'f270          2       0x20  putchar.o [21]
+    .text                 ro code   0x800'f290          2       0x1a  xsnprout.o [21]
+    .text                 ro code   0x800'f2aa          2       0x38  zero_init3.o [23]
+    .text                 ro code   0x800'f2e2          2       0x7e  lz77_init_single.o [23]
+    .iar.init_table       const     0x800'f360          4       0x30  - Linker created -
+    .rodata               const     0x800'f390                   0x0  zero_init3.o [23]
+    .rodata               const     0x800'f390                   0x0  lz77_init_single.o [23]
+    Initializer bytes     const     0x800'f390                0x34bc  <for RW-1>
+    Initializer bytes     const     0x801'284c                 0x129  <for P3-P5-1>
+                                  - 0x801'2975              0x1'17f5
+
+"P3-P5", part 1 of 2:                                         0x62b5
+  RW                               0x2028'0000                0x6144  <Block>
+    RW-1                           0x2028'0000                0x6144  <Init block>
+      .data               inited   0x2028'0000          8       0x18  display_support.o [16]
+      .data               inited   0x2028'0018          4       0x18  display_support.o [16]
+      .data               inited   0x2028'0030          4        0x4  port.o [12]
+      .data               inited   0x2028'0034          4        0x4  system_MIMXRT595S_cm33.o [6]
+      .data               inited   0x2028'0038          4        0x4  tasks.o [9]
+      .data               inited   0x2028'003c          4       0xc4  tiger_freertos.o [16]
+      .data               inited   0x2028'0100          4       0x64  tiger_freertos.o [16]
+      .data               inited   0x2028'0164          4      0x23c  tiger_freertos.o [16]
+      .data               inited   0x2028'03a0          4      0x120  tiger_freertos.o [16]
+      .data               inited   0x2028'04c0          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'0534          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'05a8          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'061c          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'0690          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'0704          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'0778          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'07ec          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'0860          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'08d4          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'0948          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'09bc          4       0x74  tiger_freertos.o [16]
+      .data               inited   0x2028'0a30          4       0x28  tiger_freertos.o [16]
+      .data               inited   0x2028'0a58          4       0x30  tiger_freertos.o [16]
+      .data               inited   0x2028'0a88          4       0x50  tiger_freertos.o [16]
+      .data               inited   0x2028'0ad8          4      0x118  tiger_freertos.o [16]
+      .data               inited   0x2028'0bf0          4       0x58  tiger_freertos.o [16]
+      .data               inited   0x2028'0c48          4       0x30  tiger_freertos.o [16]
+      .data               inited   0x2028'0c78          4       0x24  tiger_freertos.o [16]
+      .data               inited   0x2028'0c9c          4       0x54  tiger_freertos.o [16]
+      .data               inited   0x2028'0cf0          4       0x48  tiger_freertos.o [16]
+      .data               inited   0x2028'0d38          4       0x28  tiger_freertos.o [16]
+      .data               inited   0x2028'0d60          4       0x38  tiger_freertos.o [16]
+      .data               inited   0x2028'0d98          4       0x14  tiger_freertos.o [16]
+      .data               inited   0x2028'0dac          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'0dc8          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'0de4          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'0e00          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'0e1c          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'0e38          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'0e54          4       0x34  tiger_freertos.o [16]
+      .data               inited   0x2028'0e88          4       0x28  tiger_freertos.o [16]
+      .data               inited   0x2028'0eb0          4       0x18  tiger_freertos.o [16]
+      .data               inited   0x2028'0ec8          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'0ee8          4       0x28  tiger_freertos.o [16]
+      .data               inited   0x2028'0f10          4       0x28  tiger_freertos.o [16]
+      .data               inited   0x2028'0f38          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'0f58          4       0x3c  tiger_freertos.o [16]
+      .data               inited   0x2028'0f94          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'0fb4          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'0fd0          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'0fec          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'1008          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'1024          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'1044          4       0x28  tiger_freertos.o [16]
+      .data               inited   0x2028'106c          4       0x3c  tiger_freertos.o [16]
+      .data               inited   0x2028'10a8          4       0x3c  tiger_freertos.o [16]
+      .data               inited   0x2028'10e4          4       0x3c  tiger_freertos.o [16]
+      .data               inited   0x2028'1120          4       0x3c  tiger_freertos.o [16]
+      .data               inited   0x2028'115c          4       0x3c  tiger_freertos.o [16]
+      .data               inited   0x2028'1198          4       0x3c  tiger_freertos.o [16]
+      .data               inited   0x2028'11d4          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'11f4          4       0x40  tiger_freertos.o [16]
+      .data               inited   0x2028'1234          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'1254          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'1274          4       0x14  tiger_freertos.o [16]
+      .data               inited   0x2028'1288          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'12a8          4       0x58  tiger_freertos.o [16]
+      .data               inited   0x2028'1300          4       0x58  tiger_freertos.o [16]
+      .data               inited   0x2028'1358          4       0x58  tiger_freertos.o [16]
+      .data               inited   0x2028'13b0          4       0x58  tiger_freertos.o [16]
+      .data               inited   0x2028'1408          4       0x58  tiger_freertos.o [16]
+      .data               inited   0x2028'1460          4       0x58  tiger_freertos.o [16]
+      .data               inited   0x2028'14b8          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'14d4          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'14f0          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'150c          4      0x174  tiger_freertos.o [16]
+      .data               inited   0x2028'1680          4       0x30  tiger_freertos.o [16]
+      .data               inited   0x2028'16b0          4       0x30  tiger_freertos.o [16]
+      .data               inited   0x2028'16e0          4       0x30  tiger_freertos.o [16]
+      .data               inited   0x2028'1710          4       0x30  tiger_freertos.o [16]
+      .data               inited   0x2028'1740          4       0x30  tiger_freertos.o [16]
+      .data               inited   0x2028'1770          4       0x30  tiger_freertos.o [16]
+      .data               inited   0x2028'17a0          4       0xa0  tiger_freertos.o [16]
+      .data               inited   0x2028'1840          4       0x88  tiger_freertos.o [16]
+      .data               inited   0x2028'18c8          4      0x26c  tiger_freertos.o [16]
+      .data               inited   0x2028'1b34          4      0x2e4  tiger_freertos.o [16]
+      .data               inited   0x2028'1e18          4      0x218  tiger_freertos.o [16]
+      .data               inited   0x2028'2030          4       0x14  tiger_freertos.o [16]
+      .data               inited   0x2028'2044          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'2060          4      0x4a4  tiger_freertos.o [16]
+      .data               inited   0x2028'2504          4       0x28  tiger_freertos.o [16]
+      .data               inited   0x2028'252c          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'254c          4       0x20  tiger_freertos.o [16]
+      .data               inited   0x2028'256c          4       0x88  tiger_freertos.o [16]
+      .data               inited   0x2028'25f4          4       0x58  tiger_freertos.o [16]
+      .data               inited   0x2028'264c          4       0x58  tiger_freertos.o [16]
+      .data               inited   0x2028'26a4          4       0x88  tiger_freertos.o [16]
+      .data               inited   0x2028'272c          4       0x24  tiger_freertos.o [16]
+      .data               inited   0x2028'2750          4       0x50  tiger_freertos.o [16]
+      .data               inited   0x2028'27a0          4       0xbc  tiger_freertos.o [16]
+      .data               inited   0x2028'285c          4      0x3b0  tiger_freertos.o [16]
+      .data               inited   0x2028'2c0c          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'2c28          4       0x90  tiger_freertos.o [16]
+      .data               inited   0x2028'2cb8          4       0xe0  tiger_freertos.o [16]
+      .data               inited   0x2028'2d98          4       0x60  tiger_freertos.o [16]
+      .data               inited   0x2028'2df8          4       0x44  tiger_freertos.o [16]
+      .data               inited   0x2028'2e3c          4       0x44  tiger_freertos.o [16]
+      .data               inited   0x2028'2e80          4       0xf8  tiger_freertos.o [16]
+      .data               inited   0x2028'2f78          4       0x90  tiger_freertos.o [16]
+      .data               inited   0x2028'3008          4       0x34  tiger_freertos.o [16]
+      .data               inited   0x2028'303c          4       0x18  tiger_freertos.o [16]
+      .data               inited   0x2028'3054          4       0xbc  tiger_freertos.o [16]
+      .data               inited   0x2028'3110          4       0x44  tiger_freertos.o [16]
+      .data               inited   0x2028'3154          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'3170          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'318c          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'31a8          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'31c4          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'31e0          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'31fc          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'3218          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'3234          4       0x44  tiger_freertos.o [16]
+      .data               inited   0x2028'3278          4       0x44  tiger_freertos.o [16]
+      .data               inited   0x2028'32bc          4       0x40  tiger_freertos.o [16]
+      .data               inited   0x2028'32fc          4       0x7c  tiger_freertos.o [16]
+      .data               inited   0x2028'3378          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'3394          4       0x3c  tiger_freertos.o [16]
+      .data               inited   0x2028'33d0          4       0xf4  tiger_freertos.o [16]
+      .data               inited   0x2028'34c4          4       0x1c  tiger_freertos.o [16]
+      .data               inited   0x2028'34e0          4       0x34  tiger_freertos.o [16]
+      .data               inited   0x2028'3514          4       0xac  tiger_freertos.o [16]
+      .data               inited   0x2028'35c0          4       0x7c  tiger_freertos.o [16]
+      .data               inited   0x2028'363c          4       0x7c  tiger_freertos.o [16]
+      .data               inited   0x2028'36b8          4      0x224  tiger_freertos.o [16]
+      .data               inited   0x2028'38dc          4      0x10c  tiger_freertos.o [16]
+      .data               inited   0x2028'39e8          4       0x28  tiger_freertos.o [16]
+      .data               inited   0x2028'3a10          4        0x4  tiger_freertos.o [16]
+      .data               inited   0x2028'3a14          4     0x24d8  tiger_freertos.o [16]
+      .data               inited   0x2028'5eec          4      0x20c  tiger_freertos.o [16]
+      .data               inited   0x2028'60f8          4        0x4  tiger_freertos.o [16]
+      .data               inited   0x2028'60fc          4        0x4  tiger_freertos.o [16]
+      .data               inited   0x2028'6100          4        0x4  vg_lite.o [3]
+      .data               inited   0x2028'6104          4       0x30  vg_lite.o [3]
+      .data               inited   0x2028'6134          4        0x4  vg_lite_hal.o [15]
+      .data               inited   0x2028'6138          4        0x8  vg_lite_hal.o [15]
+      .data               inited   0x2028'6140          4        0x4  vglite_support.o [16]
+  P3-P5-1                          0x2028'6144                 0x171  <Init block>
+    CodeQuickAccess       inited   0x2028'6144          4      0x16c  board.o [4]
+    DataQuickAccess       inited   0x2028'62b0          4        0x4  fsl_power.o [7]
+    DataQuickAccess       inited   0x2028'62b4                   0x1  fsl_power.o [7]
+                                 - 0x2028'62b5                0x62b5
+
+"P3-P5", part 2 of 2:                                      0x13'2f94
+  ZI                               0x2028'62c0             0x13'2f94  <Block>
+    .bss                  zero     0x2028'62c0         64  0x10'0000  tiger_freertos.o [16]
+    .bss                  zero     0x2038'62c0          8       0x78  tiger_freertos.o [16]
+    .bss                  zero     0x2038'6338          4        0x4  display_support.o [16]
+    .bss                  zero     0x2038'633c          4        0x4  display_support.o [16]
+    .bss                  zero     0x2038'6340          4        0x4  display_support.o [16]
+    .bss                  zero     0x2038'6344          4       0x24  display_support.o [16]
+    .bss                  zero     0x2038'6368          4        0x4  fsl_clock.o [7]
+    .bss                  zero     0x2038'636c          4        0x4  fsl_clock.o [7]
+    .bss                  zero     0x2038'6370          4        0x4  fsl_clock.o [7]
+    .bss                  zero     0x2038'6374          4       0x14  fsl_debug_console.o [5]
+    .bss                  zero     0x2038'6388          4      0x128  fsl_dma.o [7]
+    .bss                  zero     0x2038'64b0          4       0x44  fsl_flexcomm.o [7]
+    .bss                  zero     0x2038'64f4          4       0x44  fsl_flexcomm.o [7]
+    .bss                  zero     0x2038'6538          4        0x8  fsl_flexio.o [7]
+    .bss                  zero     0x2038'6540          4        0x8  fsl_flexio.o [7]
+    .bss                  zero     0x2038'6548          4        0x8  fsl_flexio.o [7]
+    .bss                  zero     0x2038'6550          4        0x8  fsl_flexspi.o [7]
+    .bss                  zero     0x2038'6558          4        0x4  fsl_flexspi.o [7]
+    .bss                  zero     0x2038'655c          4        0x4  fsl_mipi_dsi.o [7]
+    .bss                  zero     0x2038'6560          4        0x4  fsl_mipi_dsi.o [7]
+    .bss                  zero     0x2038'6564          4        0x4  fsl_smartdma.o [7]
+    .bss                  zero     0x2038'6568          4        0x4  fsl_smartdma.o [7]
+    .bss                  zero     0x2038'656c          4   0x3'2000  heap_4.o [1]
+    .bss                  zero     0x203b'856c          4        0x8  heap_4.o [1]
+    .bss                  zero     0x203b'8574          4        0x4  heap_4.o [1]
+    .bss                  zero     0x203b'8578          4        0x4  heap_4.o [1]
+    .bss                  zero     0x203b'857c          4        0x4  heap_4.o [1]
+    .bss                  zero     0x203b'8580          4        0x4  heap_4.o [1]
+    .bss                  zero     0x203b'8584          4        0x4  heap_4.o [1]
+    .bss                  zero     0x203b'8588          4        0x4  port.o [12]
+    .bss                  zero     0x203b'858c          4       0x40  queue.o [9]
+    .bss                  zero     0x203b'85cc          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'85d0          4       0x64  tasks.o [9]
+    .bss                  zero     0x203b'8634          4       0x14  tasks.o [9]
+    .bss                  zero     0x203b'8648          4       0x14  tasks.o [9]
+    .bss                  zero     0x203b'865c          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'8660          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'8664          4       0x14  tasks.o [9]
+    .bss                  zero     0x203b'8678          4       0x14  tasks.o [9]
+    .bss                  zero     0x203b'868c          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'8690          4       0x14  tasks.o [9]
+    .bss                  zero     0x203b'86a4          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86a8          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86ac          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86b0          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86b4          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86b8          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86bc          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86c0          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86c4          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86c8          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86cc          4        0x4  tasks.o [9]
+    .bss                  zero     0x203b'86d0          4      0x1bc  tiger_freertos.o [16]
+    .bss                  zero     0x203b'888c          4        0x4  tiger_freertos.o [16]
+    .bss                  zero     0x203b'8890          4        0x4  tiger_freertos.o [16]
+    .bss                  zero     0x203b'8894          4       0x30  tiger_freertos.o [16]
+    .bss                  zero     0x203b'88c4          4       0x14  timers.o [9]
+    .bss                  zero     0x203b'88d8          4       0x14  timers.o [9]
+    .bss                  zero     0x203b'88ec          4        0x4  timers.o [9]
+    .bss                  zero     0x203b'88f0          4        0x4  timers.o [9]
+    .bss                  zero     0x203b'88f4          4        0x4  timers.o [9]
+    .bss                  zero     0x203b'88f8          4        0x4  timers.o [9]
+    .bss                  zero     0x203b'88fc          4        0x4  timers.o [9]
+    .bss                  zero     0x203b'8900          4      0x824  vg_lite.o [3]
+    .bss                  zero     0x203b'9124          4        0x4  vg_lite.o [3]
+    .bss                  zero     0x203b'9128          4        0x8  vg_lite_hal.o [15]
+    .bss                  zero     0x203b'9130          4        0x8  vg_lite_hal.o [15]
+    .bss                  zero     0x203b'9138          4        0x4  vg_lite_hal.o [15]
+    .bss                  zero     0x203b'913c          4       0x80  vg_lite_hal.o [15]
+    .bss                  zero     0x203b'91bc          4       0x80  vg_lite_hal.o [15]
+    .bss                  zero     0x203b'923c          4        0x4  vg_lite_kernel.o [2]
+    .bss                  zero     0x203b'9240          4        0x4  vglite_support.o [16]
+    .bss                  zero     0x203b'9244          4        0x4  xfail_s.o [21]
+    .bss                  zero     0x203b'9248                   0x1  port.o [12]
+                                 - 0x203b'924c             0x13'2f94
+
+"P7":                                                          0x400
+  CSTACK                           0x204f'fc00          8      0x400  <Block>
+    CSTACK                uninit   0x204f'fc00                 0x400  <Block tail>
+                                 - 0x2050'0000                 0x400
+
+Unused ranges:
+
+         From           To       Size
+         ----           --       ----
+   0x800'1168   0x800'117f       0x18
+   0x801'2975   0x81f'ffff  0x1e'd68b
+  0x2028'62b5  0x2028'62b7        0x3
+  0x203b'924c  0x204f'fbff  0x14'69b4
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x13'2f89:
+          0x2028'62c0  0x13'2f89
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x34bc (54% of destination):
+           0x800'f390     0x34bc
+    1 destination range, total size 0x6144:
+          0x2028'0000     0x6144
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x129 (80% of destination):
+           0x801'284c      0x129
+    1 destination range, total size 0x171:
+          0x2028'6144      0x171
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                     ro code  rw code  ro data    rw data
+    ------                     -------  -------  -------    -------
+command line/config:
+    ---------------------------------------------------------------
+    Total:
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\MemMang_10380518981446194715.dir: [1]
+    heap_4.o                       788                 4    204'828
+    ---------------------------------------------------------------
+    Total:                         788                 4    204'828
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLiteKernel_13338039458058586450.dir: [2]
+    vg_lite_kernel.o             1'776               140          4
+    ---------------------------------------------------------------
+    Total:                       1'776               140          4
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLite_14793736289887400244.dir: [3]
+    vg_lite.o                    7'616               664      2'140
+    vg_lite_matrix.o               640               244
+    vg_lite_path.o               2'536                88
+    ---------------------------------------------------------------
+    Total:                      10'792               996      2'140
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\board_15934270115374689736.dir: [4]
+    board.o                        688      364      592
+    clock_config.o                 272                32
+    hardware_init.o                 88               112
+    ---------------------------------------------------------------
+    Total:                       1'048      364      736
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\debug_console_lite_10650399420407185188.dir: [5]
+    fsl_debug_console.o            188                           20
+    ---------------------------------------------------------------
+    Total:                         188                           20
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\device_14273152114726608622.dir: [6]
+    system_MIMXRT595S_cm33.o     1'066                 2          4
+    ---------------------------------------------------------------
+    Total:                       1'066                 2          4
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir: [7]
+    fsl_cache.o                    368               296
+    fsl_clock.o                  3'996               140         12
+    fsl_common_arm.o               104               108
+    fsl_dma.o                      404               144        296
+    fsl_flexcomm.o               1'496               360        136
+    fsl_flexio.o                    84                           24
+    fsl_flexspi.o                2'724               444         12
+    fsl_gpio.o                     316               256
+    fsl_lcdif.o                    932               244
+    fsl_mipi_dsi.o               2'580               568          8
+    fsl_power.o                    128                 5          5
+    fsl_reset.o                    414                96
+    fsl_smartdma.o                  28                            8
+    fsl_usart.o                  1'064               244
+    ---------------------------------------------------------------
+    Total:                      14'638             2'905        501
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\flash_config_11780879271113353576.dir: [8]
+    flash_config.o                                   512
+    ---------------------------------------------------------------
+    Total:                                           512
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\freertos-kernel_2571192866384875837.dir: [9]
+    list.o                         130
+    queue.o                      2'192                           64
+    tasks.o                      3'352                10        264
+    timers.o                       892                16         60
+    ---------------------------------------------------------------
+    Total:                       6'566                26        388
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\iar_9818710279374767856.dir: [10]
+    startup_MIMXRT595S_cm33.o    1'018
+    ---------------------------------------------------------------
+    Total:                       1'018
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\lcdc_13512233312242673943.dir: [11]
+    ---------------------------------------------------------------
+    Total:
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\non_secure_6644716396771385663.dir: [12]
+    port.o                         720                 6          9
+    portasm.o                      228
+    ---------------------------------------------------------------
+    Total:                         948                 6          9
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\rt500_16774158595723956157.dir: [13]
+    fsl_smartdma_fw.o                8
+    ---------------------------------------------------------------
+    Total:                           8
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\rtos_16310905901155519592.dir: [14]
+    vg_lite_os.o                    24
+    ---------------------------------------------------------------
+    Total:                          24
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\rtos_757591685339757455.dir: [15]
+    vg_lite_hal.o                1'882               306        288
+    ---------------------------------------------------------------
+    Total:                       1'882               306        288
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\source_5634686896477721948.dir: [16]
+    display_support.o              846               220         96
+    pin_mux.o                      318
+    tiger_freertos.o               880            13'931  1'073'968
+    vglite_support.o               456                83          8
+    vglite_window.o                724               132
+    ---------------------------------------------------------------
+    Total:                       3'224            14'366  1'074'072
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\str_17904375976831631751.dir: [17]
+    ---------------------------------------------------------------
+    Total:
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\uart_2732247187628865378.dir: [18]
+    fsl_adapter_usart.o            536               276
+    ---------------------------------------------------------------
+    Total:                         536               276
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\utilities_9832829787270487890.dir: [19]
+    fsl_assert.o                    58                44
+    ---------------------------------------------------------------
+    Total:                          58                44
+
+C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir: [20]
+    fsl_dc_fb_lcdif.o            1'170               404
+    fsl_fbdev.o                    608                96
+    fsl_hx8394.o                   312               484
+    fsl_mipi_dsi_cmd.o             224
+    fsl_video_common.o             112
+    ---------------------------------------------------------------
+    Total:                       2'426               984
+
+dl7M_tln.a: [21]
+    abort.o                          6
+    exit.o                           4
+    low_level_init.o                 4
+    printf.o                        40
+    putchar.o                       32
+    vsnprint.o                      60
+    xfail_s.o                       64                            4
+    xprintfsmall_nomb.o          1'265
+    xprout.o                        22
+    xsnprout.o                      26
+    ---------------------------------------------------------------
+    Total:                       1'523                            4
+
+m7M_tls.a: [22]
+    DblMul.o                       426
+    DblToFlt.o                     104
+    FltToDbl.o                      72
+    cos_sin_tan_32.o               532
+    fpinit_M.o                      34
+    ---------------------------------------------------------------
+    Total:                       1'168
+
+rt7M_tl.a: [23]
+    ABImemclr4.o                     6
+    ABImemcpy.o                    166
+    ABImemset.o                    102
+    ABImemset48.o                   50
+    I64DivMod.o                    560
+    I64DivZer.o                      2
+    U64Shr.o                        30
+    cexit.o                          4
+    cexit_2.o                       10
+    cmain.o                         34
+    cstartup_M.o                    30
+    data_init.o                     40
+    lz77_init_single.o             126
+    memchr.o                        88
+    memcmp.o                       104
+    strchr.o                        22
+    strlen.o                        54
+    zero_init3.o                    56
+    ---------------------------------------------------------------
+    Total:                       1'484
+
+shb_l.a: [24]
+    exit.o                          20
+    ---------------------------------------------------------------
+    Total:                          20
+
+    Gaps                                               1
+    Linker created                   8                48      1'024
+-------------------------------------------------------------------
+    Grand Total:                51'189      364   21'352  1'283'282
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address       Size  Type      Object
+-----                       -------       ----  ----      ------
+.iar.init_table$$Base    0x800'f360              --   Gb  - Linker created -
+.iar.init_table$$Limit   0x800'f390              --   Gb  - Linker created -
+?main                    0x800'f1f1             Code  Gb  cmain.o [23]
+ACMP_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+ACMP_IRQHandler          0x800'a629             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+ADC0_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+ADC0_IRQHandler          0x800'a619             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+BOARD_BootClockRUN       0x800'6423       0xda  Code  Gb  clock_config.o [4]
+BOARD_DSI_Transfer       0x800'6667        0xe  Code  Lc  display_support.o [16]
+BOARD_DeinitFlash       0x2028'6145       0x2a  Code  Gb  board.o [4]
+BOARD_FlexspiClockSafeConfig
+                         0x800'2f3d        0xe  Code  Gb  board.o [4]
+BOARD_InitDebugConsole   0x800'2cc1       0x2c  Code  Gb  board.o [4]
+BOARD_InitDisplayInterface
+                         0x800'67d9       0x22  Code  Gb  display_support.o [16]
+BOARD_InitFlash         0x2028'616f       0x66  Code  Gb  board.o [4]
+BOARD_InitHardware       0x800'a39d       0x58  Code  Gb  hardware_init.o [4]
+BOARD_InitLcdPanel       0x800'6725       0x5c  Code  Lc  display_support.o [16]
+BOARD_InitLcdifClock     0x800'6675       0x4a  Code  Lc  display_support.o [16]
+BOARD_InitMipiDsiClock   0x800'66bf       0x66  Code  Lc  display_support.o [16]
+BOARD_InitMipiPanelPins
+                         0x800'a4ef       0x44  Code  Gb  pin_mux.o [16]
+BOARD_InitPsRam          0x800'2d99      0x1a4  Code  Gb  board.o [4]
+BOARD_InitPsRamPins      0x800'a433       0xbc  Code  Gb  pin_mux.o [16]
+BOARD_InitUARTPins       0x800'a40f       0x24  Code  Gb  pin_mux.o [16]
+BOARD_InitVGliteClock    0x800'dd13       0x50  Code  Lc  vglite_support.o [16]
+BOARD_PrepareDisplayController
+                         0x800'6859       0x22  Code  Gb  display_support.o [16]
+BOARD_PrepareVGLiteController
+                         0x800'dd63       0x52  Code  Gb  vglite_support.o [16]
+BOARD_PullPanelPowerPin
+                         0x800'663f       0x28  Code  Lc  display_support.o [16]
+BOARD_PullPanelResetPin
+                         0x800'6617       0x28  Code  Lc  display_support.o [16]
+BOARD_SetFlexspiClock   0x2028'61d5       0xbc  Code  Gb  board.o [4]
+BOARD_SetMipiDsiConfig   0x800'6781       0x58  Code  Lc  display_support.o [16]
+BusFault_Handler         0x800'f1ab             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+By2Pi                    0x800'e9d8       0x1c  Data  Lc  cos_sin_tan_32.o [22]
+CACHE64_GetInstance      0x800'4e1b       0x34  Code  Gb  fsl_cache.o [7]
+CACHE64_Init             0x800'4e4f       0x88  Code  Gb  fsl_cache.o [7]
+CASPER_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CASPER_IRQHandler        0x800'a731             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CLOCK_AttachClk          0x800'2fa9       0x70  Code  Gb  fsl_clock.o [7]
+CLOCK_DisableClock       0x800'7b75       0x7e  Code  Lc  fsl_lcdif.o [7]
+CLOCK_EnableClock        0x800'6577       0x70  Code  Lc  display_support.o [16]
+CLOCK_EnableClock        0x800'4d9d       0x7e  Code  Lc  fsl_cache.o [7]
+CLOCK_EnableClock        0x800'5d41       0x7e  Code  Lc  fsl_flexcomm.o [7]
+CLOCK_EnableClock        0x800'3fc9       0x7e  Code  Lc  fsl_flexspi.o [7]
+CLOCK_EnableClock        0x800'7291       0x70  Code  Lc  fsl_gpio.o [7]
+CLOCK_EnableClock        0x800'7af7       0x7e  Code  Lc  fsl_lcdif.o [7]
+CLOCK_EnableClock        0x800'688b       0x7e  Code  Lc  fsl_mipi_dsi.o [7]
+CLOCK_EnableClock        0x800'dc77       0x70  Code  Lc  vglite_support.o [16]
+CLOCK_EnableFroClk       0x800'3e45       0x1a  Code  Gb  fsl_clock.o [7]
+CLOCK_EnableLpOscClk     0x800'3e61        0xc  Code  Gb  fsl_clock.o [7]
+CLOCK_EnableSysOscClk    0x800'3dfd       0x42  Code  Gb  fsl_clock.o [7]
+CLOCK_GetAudioPfdFreq    0x800'32b7       0x8c  Code  Gb  fsl_clock.o [7]
+CLOCK_GetAudioPllClkFreq
+                         0x800'3343       0x1a  Code  Lc  fsl_clock.o [7]
+CLOCK_GetAudioPllFreq    0x800'3203       0xb4  Code  Gb  fsl_clock.o [7]
+CLOCK_GetAux0PllClkFreq
+                         0x800'31cf       0x1a  Code  Lc  fsl_clock.o [7]
+CLOCK_GetAux1PllClkFreq
+                         0x800'31e9       0x1a  Code  Lc  fsl_clock.o [7]
+CLOCK_GetDcPixelClkFreq
+                         0x800'37fd       0xa4  Code  Gb  fsl_clock.o [7]
+CLOCK_GetFRGClock        0x800'35ad      0x124  Code  Gb  fsl_clock.o [7]
+CLOCK_GetFlexcommClkFreq
+                         0x800'36d1       0xa4  Code  Gb  fsl_clock.o [7]
+CLOCK_GetFroDivFreq      0x800'335d      0x192  Code  Lc  fsl_clock.o [7]
+CLOCK_GetLpOscFreq       0x800'2f95        0x6  Code  Lc  fsl_clock.o [7]
+CLOCK_GetMainClkFreq     0x800'34ef       0xb4  Code  Gb  fsl_clock.o [7]
+CLOCK_GetMainPllClkFreq
+                         0x800'31b5       0x1a  Code  Lc  fsl_clock.o [7]
+CLOCK_GetMipiDphyClkFreq
+                         0x800'38a5       0x92  Code  Gb  fsl_clock.o [7]
+CLOCK_GetMipiDphyEscRxClkFreq
+                         0x800'3951       0xf4  Code  Gb  fsl_clock.o [7]
+CLOCK_GetMipiDphyEscTxClkFreq
+                         0x800'3a45       0x18  Code  Gb  fsl_clock.o [7]
+CLOCK_GetOsc32KFreq      0x800'2f9b        0xe  Code  Lc  fsl_clock.o [7]
+CLOCK_GetSysPfdFreq      0x800'3129       0x8c  Code  Gb  fsl_clock.o [7]
+CLOCK_GetSysPllFreq      0x800'3061       0xc2  Code  Gb  fsl_clock.o [7]
+CLOCK_GetXtalInClkFreq   0x800'2f71       0x24  Code  Lc  fsl_clock.o [7]
+CLOCK_InitAudioPfd       0x800'3d81       0x7a  Code  Gb  fsl_clock.o [7]
+CLOCK_InitAudioPll       0x800'3c65      0x11a  Code  Gb  fsl_clock.o [7]
+CLOCK_InitSysPfd         0x800'3be9       0x7a  Code  Gb  fsl_clock.o [7]
+CLOCK_InitSysPll         0x800'3acd      0x11a  Code  Gb  fsl_clock.o [7]
+CLOCK_SetClkDiv          0x800'3019       0x48  Code  Gb  fsl_clock.o [7]
+CLOCK_SetFRGClock        0x800'3a5d       0x6e  Code  Gb  fsl_clock.o [7]
+CLOCK_SetXtalFreq        0x800'641d        0x6  Code  Lc  clock_config.o [4]
+CSTACK$$Base            0x204f'fc00              --   Gb  - Linker created -
+CSTACK$$Limit           0x2050'0000              --   Gb  - Linker created -
+CTIMER0_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CTIMER0_IRQHandler       0x800'a5b9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CTIMER1_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CTIMER1_IRQHandler       0x800'a5c1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CTIMER2_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CTIMER2_IRQHandler       0x800'a6a1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CTIMER3_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CTIMER3_IRQHandler       0x800'a5d1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CTIMER4_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+CTIMER4_IRQHandler       0x800'a6a9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+DC_FB_LCDIF_Deinit       0x800'761b       0x22  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_DisableLayer
+                         0x800'76cb       0x6a  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_EnableLayer
+                         0x800'763d       0x8e  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_GetLayerDefaultConfig
+                         0x800'7805       0x52  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_GetPixelFormat
+                         0x800'754f       0x42  Code  Lc  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_GetProperty
+                         0x800'7929        0x6  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_IRQHandler   0x800'792f       0x68  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_Init         0x800'7591       0x8a  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_SetCallback
+                         0x800'78c1       0x3e  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_SetFrameBuffer
+                         0x800'7857       0x6a  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DC_FB_LCDIF_SetLayerConfig
+                         0x800'7735       0xd0  Code  Gb  fsl_dc_fb_lcdif.o [20]
+DMA0_DriverIRQHandler    0x800'a0a7        0xa  Code  Gb  fsl_dma.o [7]
+DMA0_IRQHandler          0x800'a571             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+DMA1_DriverIRQHandler    0x800'a0b5        0xa  Code  Gb  fsl_dma.o [7]
+DMA1_IRQHandler          0x800'a719             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+DMA_GetInstance          0x800'9f39       0x34  Code  Lc  fsl_dma.o [7]
+DMA_GetVirtualStartChannel
+                         0x800'9f6d       0x22  Code  Lc  fsl_dma.o [7]
+DMA_IRQHandle            0x800'9f99      0x10e  Code  Gb  fsl_dma.o [7]
+DMIC0_DriverIRQHandler   0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+DMIC0_IRQHandler         0x800'a631             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+DSI_ApbClearRxFifo       0x800'6985       0x24  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_GetAndClearInterruptStatus
+                         0x800'6909        0xe  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_GetDefaultConfig     0x800'6a35       0x4a  Code  Gb  fsl_mipi_dsi.o [7]
+DSI_GetDphyDefaultConfig
+                         0x800'6ca3      0x124  Code  Gb  fsl_mipi_dsi.o [7]
+DSI_GetInstance          0x800'6951       0x34  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_GetRxPacketHeader    0x800'691f        0x6  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_GetRxPacketType      0x800'6925        0x8  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_GetRxPacketWordCount
+                         0x800'692d        0x4  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_HandleResult         0x800'7105      0x10a  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_Init                 0x800'69a9       0x8c  Code  Gb  fsl_mipi_dsi.o [7]
+DSI_InitDphy             0x800'6bbb       0xe8  Code  Gb  fsl_mipi_dsi.o [7]
+DSI_NsToByteClk          0x800'6931        0xc  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_NsUiToByteClk        0x800'693d       0x14  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_PrepareApbTransfer   0x800'6f39       0xf6  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_ReadApbRxPayload     0x800'702f       0x66  Code  Gb  fsl_mipi_dsi.o [7]
+DSI_SendApbPacket        0x800'6917        0x8  Code  Lc  fsl_mipi_dsi.o [7]
+DSI_SetApbPacketControl
+                         0x800'6dc7       0x38  Code  Gb  fsl_mipi_dsi.o [7]
+DSI_SetDpiConfig         0x800'6a85      0x136  Code  Gb  fsl_mipi_dsi.o [7]
+DSI_TransferBlocking     0x800'7095       0x70  Code  Gb  fsl_mipi_dsi.o [7]
+DSI_WriteApbTxPayloadExt
+                         0x800'6dff      0x13a  Code  Gb  fsl_mipi_dsi.o [7]
+DSP_TIE_EXPSTATE1_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+DSP_TIE_EXPSTATE1_IRQHandler
+                         0x800'a671             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+DbgConsole_Init          0x800'3f0d       0x76  Code  Gb  fsl_debug_console.o [5]
+DebugMon_Handler         0x800'f217             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+DelayLoop                0x800'5171        0xc  Code  Lc  fsl_common_arm.o [7]
+EnableIRQ                0x800'65e7       0x24  Code  Lc  display_support.o [16]
+EnableIRQ                0x800'dce7       0x24  Code  Lc  vglite_support.o [16]
+FBDEV_BufferSwitchOffCallback
+                         0x800'a2e1       0x40  Code  Lc  fsl_fbdev.o [20]
+FBDEV_Enable             0x800'a175       0x5a  Code  Gb  fsl_fbdev.o [20]
+FBDEV_GetFrameBuffer     0x800'a267       0x3a  Code  Gb  fsl_fbdev.o [20]
+FBDEV_GetFrameBufferInfo
+                         0x800'a1cf       0x12  Code  Gb  fsl_fbdev.o [20]
+FBDEV_Open               0x800'a0cd       0xa8  Code  Gb  fsl_fbdev.o [20]
+FBDEV_SetFrameBuffer     0x800'a2a1       0x3e  Code  Gb  fsl_fbdev.o [20]
+FBDEV_SetFrameBufferInfo
+                         0x800'a1e1       0x86  Code  Gb  fsl_fbdev.o [20]
+FLEXCOMM0_DriverIRQHandler
+                         0x800'5eb7       0x42  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM0_IRQHandler     0x800'a5d9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM10_DriverIRQHandler
+                         0x800'6111       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM10_IRQHandler    0x800'a759             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM11_DriverIRQHandler
+                         0x800'6149       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM11_IRQHandler    0x800'a761             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM12_DriverIRQHandler
+                         0x800'6181       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM12_IRQHandler    0x800'a769             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM13_DriverIRQHandler
+                         0x800'61b9       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM13_IRQHandler    0x800'a771             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM14_DriverIRQHandler
+                         0x800'61f1       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM14_IRQHandler    0x800'a609             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM15_DriverIRQHandler
+                         0x800'6229       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM15_IRQHandler    0x800'a611             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM16_DriverIRQHandler
+                         0x800'6261       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM16_IRQHandler    0x800'a779             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM1_DriverIRQHandler
+                         0x800'5ef9       0x42  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM1_IRQHandler     0x800'a5e1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM2_DriverIRQHandler
+                         0x800'5f3b       0x42  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM2_IRQHandler     0x800'a5e9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM3_DriverIRQHandler
+                         0x800'5f7d       0x40  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM3_IRQHandler     0x800'a5f1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM4_DriverIRQHandler
+                         0x800'5fbd       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM4_IRQHandler     0x800'a5f9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM5_DriverIRQHandler
+                         0x800'5ff5       0x36  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM5_IRQHandler     0x800'a601             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM6_DriverIRQHandler
+                         0x800'602b       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM6_IRQHandler     0x800'a6c1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM7_DriverIRQHandler
+                         0x800'6069       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM7_IRQHandler     0x800'a6c9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM8_DriverIRQHandler
+                         0x800'60a1       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM8_IRQHandler     0x800'a749             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM9_DriverIRQHandler
+                         0x800'60d9       0x38  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM9_IRQHandler     0x800'a751             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXCOMM_GetInstance     0x800'5dfb       0x34  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM_Init            0x800'5e83       0x34  Code  Gb  fsl_flexcomm.o [7]
+FLEXCOMM_PeripheralIsPresent
+                         0x800'5dbf       0x3c  Code  Lc  fsl_flexcomm.o [7]
+FLEXCOMM_SetPeriph       0x800'5e2f       0x54  Code  Lc  fsl_flexcomm.o [7]
+FLEXIO_CommonIRQHandler
+                         0x800'a32d       0x3e  Code  Lc  fsl_flexio.o [7]
+FLEXIO_DriverIRQHandler
+                         0x800'a379        0x8  Code  Gb  fsl_flexio.o [7]
+FLEXIO_IRQHandler        0x800'a789             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXSPI0_FLEXSPI1_DriverIRQHandler
+                         0x800'4a21       0x26  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI0_FLEXSPI1_IRQHandler
+                         0x800'a6b9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+FLEXSPI_CalculateDll     0x800'412f       0x8e  Code  Lc  fsl_flexspi.o [7]
+FLEXSPI_CheckAndClearError
+                         0x800'41bd       0x54  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_CheckInputLutLocation
+                         0x800'4093       0x68  Code  Lc  fsl_flexspi.o [7]
+FLEXSPI_ClearInterruptStatusFlags
+                         0x800'4047        0x4  Code  Lc  fsl_flexspi.o [7]
+FLEXSPI_GetBusIdleStatus
+                         0x800'404b       0x18  Code  Lc  fsl_flexspi.o [7]
+FLEXSPI_GetDefaultConfig
+                         0x800'43f5       0xce  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_GetInstance      0x800'40fb       0x34  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_Init             0x800'4215      0x1dc  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_Memset           0x800'4063       0x30  Code  Lc  fsl_flexspi.o [7]
+FLEXSPI_ReadBlocking     0x800'47f5      0x104  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_SetFlashConfig   0x800'453b      0x158  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_SoftwareReset    0x800'4693       0x1e  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_TransferBlocking
+                         0x800'48f9       0xda  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_UpdateDllValue   0x800'44c3       0x78  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_UpdateLUT        0x800'46b1       0x80  Code  Gb  fsl_flexspi.o [7]
+FLEXSPI_WriteBlocking    0x800'4735       0xc0  Code  Gb  fsl_flexspi.o [7]
+GPIO_EnablePortClock     0x800'7301       0x24  Code  Lc  fsl_gpio.o [7]
+GPIO_INTA_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+GPIO_INTA_IRQHandler     0x800'a579             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+GPIO_INTB_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+GPIO_INTB_IRQHandler     0x800'a581             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+GPIO_PinInit             0x800'7371       0x5c  Code  Gb  fsl_gpio.o [7]
+GPIO_PinWrite            0x800'660b        0xc  Code  Lc  display_support.o [16]
+GPIO_PortInit            0x800'7325       0x1a  Code  Gb  fsl_gpio.o [7]
+GPU_DriverIRQHandler     0x800'dd0b        0x8  Code  Gb  vglite_support.o [16]
+GPU_IRQHandler           0x800'a791             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+HAL_UartGetStatus        0x800'51d9       0x10  Code  Lc  fsl_adapter_usart.o [18]
+HAL_UartInit             0x800'52eb       0x28  Code  Gb  fsl_adapter_usart.o [18]
+HAL_UartInitCommon       0x800'51e9      0x102  Code  Lc  fsl_adapter_usart.o [18]
+HAL_UartReceiveBlocking
+                         0x800'5313       0x64  Code  Gb  fsl_adapter_usart.o [18]
+HAL_UartSendBlocking     0x800'5377       0x5a  Code  Gb  fsl_adapter_usart.o [18]
+HASHCRYPT_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+HASHCRYPT_IRQHandler     0x800'a741             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+HWVAD0_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+HWVAD0_IRQHandler        0x800'a651             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+HX8394_Deinit            0x800'74c1       0x20  Code  Gb  fsl_hx8394.o [20]
+HX8394_Init              0x800'73cd       0xe4  Code  Gb  fsl_hx8394.o [20]
+HX8394_Start             0x800'74e1       0x12  Code  Gb  fsl_hx8394.o [20]
+HX8394_Stop              0x800'74f3       0x12  Code  Gb  fsl_hx8394.o [20]
+HYPERVISOR_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+HYPERVISOR_IRQHandler    0x800'a641             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+HardFault_Handler        0x800'e6ef             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+I3C0_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+I3C0_IRQHandler          0x800'a6f1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+I3C1_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+I3C1_IRQHandler          0x800'a781             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+IOPCTL_PinMuxSet         0x800'a3f5       0x1a  Code  Lc  pin_mux.o [16]
+LCDIF_Deinit             0x800'7c6b       0x1a  Code  Gb  fsl_lcdif.o [7]
+LCDIF_DisableInterrupts
+                         0x800'753b        0xc  Code  Lc  fsl_dc_fb_lcdif.o [20]
+LCDIF_DpiModeGetDefaultConfig
+                         0x800'7c85       0x54  Code  Gb  fsl_lcdif.o [7]
+LCDIF_DpiModeSetConfig   0x800'7cd9       0xea  Code  Gb  fsl_lcdif.o [7]
+LCDIF_DriverIRQHandler   0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+LCDIF_EnableInterrupts   0x800'752f        0xc  Code  Lc  fsl_dc_fb_lcdif.o [20]
+LCDIF_GetAndClearInterruptPendingFlags
+                         0x800'7547        0x8  Code  Lc  fsl_dc_fb_lcdif.o [20]
+LCDIF_GetInstance        0x800'7bf3       0x34  Code  Lc  fsl_lcdif.o [7]
+LCDIF_IRQHandler         0x800'67fb        0xa  Code  Gb  display_support.o [16]
+LCDIF_Init               0x800'7c27       0x44  Code  Gb  fsl_lcdif.o [7]
+LCDIF_SetFrameBufferAddr
+                         0x800'7505       0x2a  Code  Lc  fsl_dc_fb_lcdif.o [20]
+LCDIF_SetFrameBufferConfig
+                         0x800'7dc3       0x4e  Code  Gb  fsl_lcdif.o [7]
+LCDIF_SetFrameBufferStride
+                         0x800'7e19       0x28  Code  Gb  fsl_lcdif.o [7]
+MIPI_DSI_DCS_EnterSleepMode
+                         0x800'7a4f       0x46  Code  Gb  fsl_mipi_dsi_cmd.o [20]
+MIPI_DSI_DCS_SetDisplayOn
+                         0x800'7a09       0x46  Code  Gb  fsl_mipi_dsi_cmd.o [20]
+MIPI_DSI_GenericWrite    0x800'7a95       0x54  Code  Gb  fsl_mipi_dsi_cmd.o [20]
+MIPI_DriverIRQHandler    0x800'722d       0x10  Code  Gb  fsl_mipi_dsi.o [7]
+MIPI_IRQHandler          0x800'a799             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+MRT0_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+MRT0_IRQHandler          0x800'a5b1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+MU_A_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+MU_A_IRQHandler          0x800'a679             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+MemManage_Handler        0x800'f16b             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+NMI_Handler              0x800'abdf             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+OS_EVENT_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+OS_EVENT_IRQHandler      0x800'a6b1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT0_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT0_IRQHandler      0x800'a589             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT1_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT1_IRQHandler      0x800'a591             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT2_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT2_IRQHandler      0x800'a599             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT3_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT3_IRQHandler      0x800'a5a1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT4_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT4_IRQHandler      0x800'a681             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT5_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT5_IRQHandler      0x800'a689             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT6_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT6_IRQHandler      0x800'a691             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT7_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PIN_INT7_IRQHandler      0x800'a699             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PMU_PMIC_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PMU_PMIC_IRQHandler      0x800'a739             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+POWERQUAD_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+POWERQUAD_IRQHandler     0x800'a729             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+POWER_ApplyPD            0x800'4b45       0x36  Code  Gb  fsl_power.o [7]
+POWER_DisablePD          0x800'4b1d       0x28  Code  Gb  fsl_power.o [7]
+POWER_SetDeepSleepClock
+                         0x800'4b7b        0x6  Code  Gb  fsl_power.o [7]
+POWER_UpdateOscSettlingTime
+                         0x800'4b15        0x8  Code  Gb  fsl_power.o [7]
+PUF_DriverIRQHandler     0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PUF_IRQHandler           0x800'a721             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+PendSV_Handler           0x800'8f31             Code  Gb  portasm.o [12]
+RESET_ClearPeripheralReset
+                         0x800'4c2b       0xa2  Code  Gb  fsl_reset.o [7]
+RESET_PeripheralReset    0x800'4d1d       0x16  Code  Gb  fsl_reset.o [7]
+RESET_ReleasePeripheralReset
+                         0x800'7ae9        0xe  Code  Lc  fsl_lcdif.o [7]
+RESET_ReleasePeripheralReset
+                         0x800'687d        0xe  Code  Lc  fsl_mipi_dsi.o [7]
+RESET_SetPeripheralReset
+                         0x800'4b95       0x96  Code  Gb  fsl_reset.o [7]
+RNG_DriverIRQHandler     0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+RNG_IRQHandler           0x800'a661             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+RO$$Base                 0x800'1180              --   Gb  - Linker created -
+RO$$Limit                0x801'2975              --   Gb  - Linker created -
+RTC_DriverIRQHandler     0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+RTC_IRQHandler           0x800'a669             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+RW$$Base                0x2028'0000              --   Gb  - Linker created -
+RW$$Limit               0x2028'6144              --   Gb  - Linker created -
+Region$$Table$$Base      0x800'f360              --   Gb  - Linker created -
+Region$$Table$$Limit     0x800'f390              --   Gb  - Linker created -
+Reserved39_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+Reserved39_IRQHandler    0x800'a621             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+Reserved42_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+Reserved42_IRQHandler    0x800'a639             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+Reserved46_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+Reserved46_IRQHandler    0x800'a659             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+Reserved88_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+Reserved88_IRQHandler    0x800'a7a1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+Reset_Handler            0x800'a535             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SCT0_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SCT0_IRQHandler          0x800'a5c9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SDK_DelayAtLeastUs       0x800'517d       0x50  Code  Gb  fsl_common_arm.o [7]
+SDMA_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SDMA_IRQHandler          0x800'f253        0x8  Code  Gb  fsl_smartdma_fw.o [13]
+SECURE_VIOLATION_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SECURE_VIOLATION_IRQHandler
+                         0x800'a649             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SGPIO_INTA_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SGPIO_INTA_IRQHandler    0x800'a6e1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SGPIO_INTB_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SGPIO_INTB_IRQHandler    0x800'a6e9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SMARTDMA_HandleIRQ       0x800'a381       0x14  Code  Gb  fsl_smartdma.o [7]
+SVC_Handler              0x800'8f89             Code  Gb  portasm.o [12]
+SecureFault_Handler      0x800'f1ef             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+SysTick_Handler          0x800'90b1       0x20  Code  Gb  port.o [12]
+SystemCoreClock         0x2028'0034        0x4  Data  Gb  system_MIMXRT595S_cm33.o [6]
+SystemCoreClockUpdate    0x800'a917      0x190  Code  Gb  system_MIMXRT595S_cm33.o [6]
+SystemInit               0x800'aaf5       0xe8  Code  Wk  system_MIMXRT595S_cm33.o [6]
+SystemInitHook           0x800'abdd        0x2  Code  Wk  system_MIMXRT595S_cm33.o [6]
+USART_EnableContinuousSCLK
+                         0x800'5425       0x1c  Code  Lc  fsl_usart.o [7]
+USART_GetDefaultConfig   0x800'55a1       0x68  Code  Gb  fsl_usart.o [7]
+USART_Init               0x800'5441      0x160  Code  Gb  fsl_usart.o [7]
+USART_ReadBlocking       0x800'577d       0xba  Code  Gb  fsl_usart.o [7]
+USART_SetBaudRate        0x800'5609      0x116  Code  Gb  fsl_usart.o [7]
+USART_WriteBlocking      0x800'571f       0x5e  Code  Gb  fsl_usart.o [7]
+USB0_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+USB0_IRQHandler          0x800'a6f9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+USB0_NEEDCLK_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+USB0_NEEDCLK_IRQHandler
+                         0x800'a701             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+USB_PHYDCD_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+USB_PHYDCD_IRQHandler    0x800'a711             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+USDHC0_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+USDHC0_IRQHandler        0x800'a6d1             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+USDHC1_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+USDHC1_IRQHandler        0x800'a6d9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+UTICK0_DriverIRQHandler
+                         0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+UTICK0_IRQHandler        0x800'a5a9             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+UsageFault_Handler       0x800'f1cb             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+VGLITE_CreateDisplay     0x800'd781       0x1e  Code  Gb  vglite_window.o [16]
+VGLITE_CreateWindow      0x800'd79f      0x17a  Code  Gb  vglite_window.o [16]
+VGLITE_GetRenderTarget   0x800'd92d       0x48  Code  Gb  vglite_window.o [16]
+VGLITE_SwapBuffers       0x800'd975       0x38  Code  Gb  vglite_window.o [16]
+VIDEO_DelayMs            0x800'7999       0x22  Code  Gb  fsl_video_common.o [20]
+VIDEO_STACK_Init         0x800'79bb        0xe  Code  Gb  fsl_video_common.o [20]
+VIDEO_STACK_Pop          0x800'79c9       0x22  Code  Gb  fsl_video_common.o [20]
+VIDEO_STACK_Push         0x800'79eb       0x1e  Code  Gb  fsl_video_common.o [20]
+WDT0_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+WDT0_IRQHandler          0x800'a569             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+WDT1_DriverIRQHandler    0x800'a7ad             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+WDT1_IRQHandler          0x800'a709             Code  Wk  startup_MIMXRT595S_cm33.o [10]
+ZI$$Base                0x2028'62c0              --   Gb  - Linker created -
+ZI$$Limit               0x203b'924c              --   Gb  - Linker created -
+_LC                      0x800'584d        0x6  Code  Lc  xprintfsmall_nomb.o [21]
+_LitobSmallNoMb          0x800'5c1b       0xce  Code  Lc  xprintfsmall_nomb.o [21]
+_PrintfSmallNoMb         0x800'5855      0x3ba  Code  Gb  xprintfsmall_nomb.o [21]
+_Prout                   0x800'f25b       0x16  Code  Gb  xprout.o [21]
+_PutcharsSmallNoMb       0x800'5ce9       0x2e  Code  Lc  xprintfsmall_nomb.o [21]
+_SNProut                 0x800'f291       0x1a  Code  Gb  xsnprout.o [21]
+__NVIC_EnableIRQ         0x800'652d       0x1e  Code  Lc  display_support.o [16]
+__NVIC_EnableIRQ         0x800'dc2d       0x1e  Code  Lc  vglite_support.o [16]
+__NVIC_SetPriority       0x800'654b       0x2c  Code  Lc  display_support.o [16]
+__NVIC_SetPriority       0x800'dc4b       0x2c  Code  Lc  vglite_support.o [16]
+__RAM_VECTOR_TABLE_SIZE {Abs}
+                                0x0              --   Gb  <internal module>
+__VECTOR_RAM {Abs}       0x800'1000              --   Gb  <internal module>
+__VECTOR_TABLE {Abs}     0x800'1000              --   Gb  <internal module>
+__Vectors                0x800'1000              --   Gb  startup_MIMXRT595S_cm33.o [10]
+__Vectors_End            0x800'1168             Data  Gb  startup_MIMXRT595S_cm33.o [10]
+__Vectors_Size {Abs}          0x168              --   Gb  startup_MIMXRT595S_cm33.o [10]
+__aeabi_assert           0x800'4f0d       0x34  Code  Gb  fsl_assert.o [19]
+__aeabi_d2f              0x800'e6f1             Code  Gb  DblToFlt.o [22]
+__aeabi_dmul             0x800'e545             Code  Gb  DblMul.o [22]
+__aeabi_f2d              0x800'e4fd             Code  Gb  FltToDbl.o [22]
+__aeabi_ldiv0            0x800'5421             Code  Gb  I64DivZer.o [23]
+__aeabi_llsr             0x800'f14d             Code  Gb  U64Shr.o [23]
+__aeabi_memclr4          0x800'8ba5             Code  Gb  ABImemclr4.o [23]
+__aeabi_memcpy           0x800'4a6d             Code  Gb  ABImemcpy.o [23]
+__aeabi_memcpy4          0x800'4a8d             Code  Gb  ABImemcpy.o [23]
+__aeabi_memcpy8          0x800'4a8d             Code  Gb  ABImemcpy.o [23]
+__aeabi_memset           0x800'4d35             Code  Gb  ABImemset.o [23]
+__aeabi_uldivmod         0x800'4f41             Code  Gb  I64DivMod.o [23]
+__cmain                  0x800'f1f1             Code  Gb  cmain.o [23]
+__exit                   0x800'6409       0x14  Code  Gb  exit.o [24]
+__iar_Fail_s             0x800'6331       0x1c  Code  Gb  xfail_s.o [21]
+__iar_Memchr             0x800'63a9             Code  Gb  memchr.o [23]
+__iar_Memset             0x800'4d35             Code  Gb  ABImemset.o [23]
+__iar_Memset4_word       0x800'9641             Code  Gb  ABImemset48.o [23]
+__iar_Memset8_word       0x800'9641             Code  Gb  ABImemset48.o [23]
+__iar_Memset_word        0x800'4d3d             Code  Gb  ABImemset.o [23]
+__iar_Sin_accurate32     0x800'e7e1      0x1c8  Code  Lc  cos_sin_tan_32.o [22]
+__iar_Strchr             0x800'6319             Code  Gb  strchr.o [23]
+__iar_cos_accurate32     0x800'e9d1        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_cos_accuratef      0x800'e9d1        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_cos_medium32       0x800'e9d1        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_cos_mediumf        0x800'e9d1        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_cos_small32        0x800'e9d1        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_cos_smallf         0x800'e9d1        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_cosf               0x800'e9d1        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_data_init3         0x800'f219       0x28  Code  Gb  data_init.o [23]
+__iar_init_vfp           0x800'f1cd             Code  Gb  fpinit_M.o [22]
+__iar_llswitch           0x800'e7c1             Code  Wk  vglite_window.o [16]
+__iar_lz77_init_single3
+                         0x800'f2e3       0x7e  Code  Gb  lz77_init_single.o [23]
+__iar_program_start      0x800'f1ad             Code  Gb  cstartup_M.o [23]
+__iar_sin_accurate32     0x800'e9d5        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_sin_accuratef      0x800'e9d5        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_sin_medium32       0x800'e9d5        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_sin_mediumf        0x800'e9d5        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_sin_small32        0x800'e9d5        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_sin_smallf         0x800'e9d5        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_sinf               0x800'e9d5        0x4  Code  Gb  cos_sin_tan_32.o [22]
+__iar_zero_init3         0x800'f2ab       0x38  Code  Gb  zero_init3.o [23]
+__low_level_init         0x800'f213        0x4  Code  Gb  low_level_init.o [21]
+__vector_table           0x800'1000             Data  Gb  startup_MIMXRT595S_cm33.o [10]
+__vector_table_0x1c      0x800'101c             Data  Gb  startup_MIMXRT595S_cm33.o [10]
+__write                  0x800'3f83       0x38  Code  Wk  fsl_debug_console.o [5]
+_call_main               0x800'f1fd             Code  Gb  cmain.o [23]
+_exit                    0x800'f245             Code  Gb  cexit.o [23]
+_exit_2                  0x800'f249             Code  Gb  cexit_2.o [23]
+_memset                  0x800'ea7d        0xe  Code  Lc  vg_lite_hal.o [15]
+abort                    0x800'6401        0x6  Code  Gb  abort.o [21]
+add_list                 0x800'ea4f       0x14  Code  Lc  vg_lite_hal.o [15]
+animateTiger             0x800'ad79       0x58  Code  Gb  tiger_freertos.o [16]
+check_compress           0x800'b9b9        0xa  Code  Gb  vg_lite.o [3]
+check_hardware_chip_info
+                         0x800'b939       0x80  Code  Lc  vg_lite.o [3]
+cleanup                  0x800'ac11       0x2c  Code  Lc  tiger_freertos.o [16]
+color_data              0x2028'5eec      0x20c  Data  Gb  tiger_freertos.o [16]
+command_buffer_size     0x2028'6100        0x4  Data  Gb  vg_lite.o [3]
+contiguousMem           0x203b'9128        0x8  Data  Gb  vg_lite_hal.o [15]
+convert_blend            0x800'bee5       0xae  Code  Gb  vg_lite.o [3]
+convert_path_format      0x800'af51       0x30  Code  Lc  vg_lite_path.o [3]
+convert_path_quality     0x800'af81       0x22  Code  Lc  vg_lite_path.o [3]
+convert_target_format    0x800'bbd3      0x2f8  Code  Lc  vg_lite.o [3]
+convert_uv_swizzle       0x800'bf93       0x1c  Code  Gb  vg_lite.o [3]
+convert_yuv2rgb          0x800'bfaf       0x1e  Code  Gb  vg_lite.o [3]
+cosf                     0x800'e9d1        0x4  Code  Gb  cos_sin_tan_32.o [22]
+deepSleepClk            0x2028'62b4        0x1  Data  Lc  fsl_power.o [7]
+delete_list              0x800'ea63       0x1a  Code  Lc  vg_lite_hal.o [15]
+device                  0x203b'9138        0x4  Data  Lc  vg_lite_hal.o [15]
+display                 0x2038'62c0       0x78  Data  Lc  tiger_freertos.o [16]
+do_allocate              0x800'e1f3       0x2a  Code  Lc  vg_lite_kernel.o [2]
+do_cache                 0x800'e395       0x12  Code  Lc  vg_lite_kernel.o [2]
+do_debug                 0x800'e30d        0x4  Code  Lc  vg_lite_kernel.o [2]
+do_export_memory         0x800'e3a7       0x10  Code  Lc  vg_lite_kernel.o [2]
+do_free                  0x800'e21d       0x10  Code  Lc  vg_lite_kernel.o [2]
+do_get_running_time      0x800'e3b7        0x8  Code  Lc  vg_lite_kernel.o [2]
+do_gpu_close             0x800'e2d9       0x12  Code  Lc  vg_lite_kernel.o [2]
+do_initialize            0x800'e0dd       0x2c  Code  Lc  vg_lite_kernel.o [2]
+do_map                   0x800'e311       0x36  Code  Lc  vg_lite_kernel.o [2]
+do_map_memory            0x800'e375       0x10  Code  Lc  vg_lite_kernel.o [2]
+do_peek                  0x800'e355       0x10  Code  Lc  vg_lite_kernel.o [2]
+do_query_mem             0x800'e365       0x10  Code  Lc  vg_lite_kernel.o [2]
+do_reset                 0x800'e2c1       0x18  Code  Lc  vg_lite_kernel.o [2]
+do_submit                0x800'e22d       0x4c  Code  Lc  vg_lite_kernel.o [2]
+do_terminate             0x800'e167       0x14  Code  Lc  vg_lite_kernel.o [2]
+do_unmap                 0x800'e347        0xe  Code  Lc  vg_lite_kernel.o [2]
+do_unmap_memory          0x800'e385       0x10  Code  Lc  vg_lite_kernel.o [2]
+do_wait                  0x800'e279       0x48  Code  Lc  vg_lite_kernel.o [2]
+dsiDevice               0x2028'0018       0x18  Data  Lc  display_support.o [16]
+dstbuf_align_check       0x800'becb       0x1a  Code  Gb  vg_lite.o [3]
+exit                     0x800'f241        0x4  Code  Gb  exit.o [21]
+flash_config             0x800'0400      0x200  Data  Gb  flash_config.o [8]
+flexspi_hyper_ram_get_mcr
+                         0x800'2d25       0x38  Code  Lc  board.o [4]
+flexspi_hyper_ram_reset
+                         0x800'2d5d       0x3c  Code  Lc  board.o [4]
+flexspi_hyper_ram_write_mcr
+                         0x800'2ced       0x38  Code  Lc  board.o [4]
+flush_target             0x800'c85b       0x32  Code  Lc  vg_lite.o [3]
+fsl_assert_hook          0x800'5419        0x6  Code  Wk  fsl_assert.o [19]
+g_audioPllConfig_BOARD_BootClockRUN
+                         0x800'1308       0x10  Data  Gb  clock_config.o [4]
+g_clkinFreq             0x2038'636c        0x4  Data  Gb  fsl_clock.o [7]
+g_dc                     0x800'1390        0xc  Data  Gb  display_support.o [16]
+g_dcFbOpsLcdif           0x800'1860       0x24  Data  Gb  fsl_dc_fb_lcdif.o [20]
+g_mclkFreq              0x2038'6370        0x4  Data  Gb  fsl_clock.o [7]
+g_sysPllConfig_BOARD_BootClockRUN
+                         0x800'12f8       0x10  Data  Gb  clock_config.o [4]
+g_xtalFreq              0x2038'6368        0x4  Data  Gb  fsl_clock.o [7]
+getFroDivClk             0x800'a7b5      0x162  Code  Lc  system_MIMXRT595S_cm33.o [6]
+getTime                  0x800'ae5b        0xc  Code  Gb  tiger_freertos.o [16]
+get_format_bytes         0x800'ba55      0x17e  Code  Gb  vg_lite.o [3]
+gpu                      0x800'ddf5       0xda  Code  Lc  vg_lite_kernel.o [2]
+gpuMemBase              0x203b'9130        0x8  Data  Gb  vg_lite_hal.o [15]
+gpu_mem_base            0x203b'9240        0x4  Data  Lc  vglite_support.o [16]
+has_valid_command_buffer
+                         0x800'b9c3       0x2e  Code  Lc  vg_lite.o [3]
+heap_size               0x2028'6138        0x8  Data  Lc  vg_lite_hal.o [15]
+hx8394Handle            0x2028'0000       0x18  Data  Lc  display_support.o [16]
+hx8394Resource           0x800'1368        0xc  Data  Lc  display_support.o [16]
+hx8394_ops               0x800'1eac       0x10  Data  Gb  fsl_hx8394.o [20]
+identity_mtx            0x2028'6104       0x30  Data  Gb  vg_lite.o [3]
+init_3rd                 0x800'decf        0x8  Code  Lc  vg_lite_kernel.o [2]
+init_vg_lite             0x800'ac3d      0x13a  Code  Lc  tiger_freertos.o [16]
+init_vglite              0x800'ded7      0x206  Code  Lc  vg_lite_kernel.o [2]
+init_vglite::__FUNCTION__
+                         0x800'2a0c        0xc  Data  Lc  vg_lite_kernel.o [2]
+main                     0x800'abe1       0x30  Code  Gb  tiger_freertos.o [16]
+matrix                  0x203b'8894       0x30  Data  Lc  tiger_freertos.o [16]
+memchr                   0x800'63a9             Code  Gb  memchr.o [23]
+memcmp                   0x800'e759             Code  Gb  memcmp.o [23]
+mipiDsiDphyBitClkFreq_Hz
+                        0x2038'633c        0x4  Data  Lc  display_support.o [16]
+mipiDsiDpiClkFreq_Hz    0x2038'6340        0x4  Data  Lc  display_support.o [16]
+mipiDsiTxEscClkFreq_Hz  0x2038'6338        0x4  Data  Lc  display_support.o [16]
+multiply                 0x800'd9f9       0x8c  Code  Lc  vg_lite_matrix.o [3]
+oscSettlingTime         0x2028'62b0        0x4  Data  Lc  fsl_power.o [7]
+path                    0x2028'3a14     0x24d8  Data  Gb  tiger_freertos.o [16]
+pathCount               0x2028'3a10        0x4  Data  Gb  tiger_freertos.o [16]
+path_data0              0x2028'003c       0xc4  Data  Gb  tiger_freertos.o [16]
+path_data101            0x2028'18c8      0x26c  Data  Gb  tiger_freertos.o [16]
+path_data103            0x2028'1b34      0x2e4  Data  Gb  tiger_freertos.o [16]
+path_data109            0x2028'1e18      0x218  Data  Gb  tiger_freertos.o [16]
+path_data111            0x2028'2030       0x14  Data  Gb  tiger_freertos.o [16]
+path_data112            0x2028'2044       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data113            0x2028'2060      0x4a4  Data  Gb  tiger_freertos.o [16]
+path_data115            0x2028'2504       0x28  Data  Gb  tiger_freertos.o [16]
+path_data116            0x2028'252c       0x20  Data  Gb  tiger_freertos.o [16]
+path_data117            0x2028'254c       0x20  Data  Gb  tiger_freertos.o [16]
+path_data118            0x2028'256c       0x88  Data  Gb  tiger_freertos.o [16]
+path_data12             0x2028'0164      0x23c  Data  Gb  tiger_freertos.o [16]
+path_data121            0x2028'25f4       0x58  Data  Gb  tiger_freertos.o [16]
+path_data122            0x2028'264c       0x58  Data  Gb  tiger_freertos.o [16]
+path_data123            0x2028'26a4       0x88  Data  Gb  tiger_freertos.o [16]
+path_data124            0x2028'272c       0x24  Data  Gb  tiger_freertos.o [16]
+path_data125            0x2028'2750       0x50  Data  Gb  tiger_freertos.o [16]
+path_data126            0x2028'27a0       0xbc  Data  Gb  tiger_freertos.o [16]
+path_data127            0x2028'285c      0x3b0  Data  Gb  tiger_freertos.o [16]
+path_data13             0x2028'03a0      0x120  Data  Gb  tiger_freertos.o [16]
+path_data131            0x2028'2c0c       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data132            0x2028'2c28       0x90  Data  Gb  tiger_freertos.o [16]
+path_data135            0x2028'2cb8       0xe0  Data  Gb  tiger_freertos.o [16]
+path_data137            0x2028'2d98       0x60  Data  Gb  tiger_freertos.o [16]
+path_data138            0x2028'2df8       0x44  Data  Gb  tiger_freertos.o [16]
+path_data139            0x2028'2e3c       0x44  Data  Gb  tiger_freertos.o [16]
+path_data14             0x2028'04c0       0x74  Data  Gb  tiger_freertos.o [16]
+path_data140            0x2028'2e80       0xf8  Data  Gb  tiger_freertos.o [16]
+path_data15             0x2028'0534       0x74  Data  Gb  tiger_freertos.o [16]
+path_data150            0x2028'2f78       0x90  Data  Gb  tiger_freertos.o [16]
+path_data157            0x2028'3008       0x34  Data  Gb  tiger_freertos.o [16]
+path_data159            0x2028'303c       0x18  Data  Gb  tiger_freertos.o [16]
+path_data16             0x2028'05a8       0x74  Data  Gb  tiger_freertos.o [16]
+path_data160            0x2028'3054       0xbc  Data  Gb  tiger_freertos.o [16]
+path_data161            0x2028'3110       0x44  Data  Gb  tiger_freertos.o [16]
+path_data162            0x2028'3154       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data163            0x2028'3170       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data164            0x2028'318c       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data165            0x2028'31a8       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data166            0x2028'31c4       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data167            0x2028'31e0       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data168            0x2028'31fc       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data169            0x2028'3218       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data17             0x2028'061c       0x74  Data  Gb  tiger_freertos.o [16]
+path_data170            0x2028'3234       0x44  Data  Gb  tiger_freertos.o [16]
+path_data171            0x2028'3278       0x44  Data  Gb  tiger_freertos.o [16]
+path_data172            0x2028'32bc       0x40  Data  Gb  tiger_freertos.o [16]
+path_data175            0x2028'32fc       0x7c  Data  Gb  tiger_freertos.o [16]
+path_data18             0x2028'0690       0x74  Data  Gb  tiger_freertos.o [16]
+path_data181            0x2028'3378       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data182            0x2028'3394       0x3c  Data  Gb  tiger_freertos.o [16]
+path_data183            0x2028'33d0       0xf4  Data  Gb  tiger_freertos.o [16]
+path_data19             0x2028'0704       0x74  Data  Gb  tiger_freertos.o [16]
+path_data193            0x2028'34c4       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data194            0x2028'34e0       0x34  Data  Gb  tiger_freertos.o [16]
+path_data196            0x2028'3514       0xac  Data  Gb  tiger_freertos.o [16]
+path_data20             0x2028'0778       0x74  Data  Gb  tiger_freertos.o [16]
+path_data203            0x2028'35c0       0x7c  Data  Gb  tiger_freertos.o [16]
+path_data208            0x2028'363c       0x7c  Data  Gb  tiger_freertos.o [16]
+path_data21             0x2028'07ec       0x74  Data  Gb  tiger_freertos.o [16]
+path_data214            0x2028'36b8      0x224  Data  Gb  tiger_freertos.o [16]
+path_data22             0x2028'0860       0x74  Data  Gb  tiger_freertos.o [16]
+path_data226            0x2028'38dc      0x10c  Data  Gb  tiger_freertos.o [16]
+path_data23             0x2028'08d4       0x74  Data  Gb  tiger_freertos.o [16]
+path_data236            0x2028'39e8       0x28  Data  Gb  tiger_freertos.o [16]
+path_data24             0x2028'0948       0x74  Data  Gb  tiger_freertos.o [16]
+path_data25             0x2028'09bc       0x74  Data  Gb  tiger_freertos.o [16]
+path_data26             0x2028'0a30       0x28  Data  Gb  tiger_freertos.o [16]
+path_data27             0x2028'0a58       0x30  Data  Gb  tiger_freertos.o [16]
+path_data28             0x2028'0a88       0x50  Data  Gb  tiger_freertos.o [16]
+path_data29             0x2028'0ad8      0x118  Data  Gb  tiger_freertos.o [16]
+path_data35             0x2028'0bf0       0x58  Data  Gb  tiger_freertos.o [16]
+path_data36             0x2028'0c48       0x30  Data  Gb  tiger_freertos.o [16]
+path_data37             0x2028'0c78       0x24  Data  Gb  tiger_freertos.o [16]
+path_data38             0x2028'0c9c       0x54  Data  Gb  tiger_freertos.o [16]
+path_data39             0x2028'0cf0       0x48  Data  Gb  tiger_freertos.o [16]
+path_data40             0x2028'0d38       0x28  Data  Gb  tiger_freertos.o [16]
+path_data41             0x2028'0d60       0x38  Data  Gb  tiger_freertos.o [16]
+path_data42             0x2028'0d98       0x14  Data  Gb  tiger_freertos.o [16]
+path_data43             0x2028'0dac       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data44             0x2028'0dc8       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data45             0x2028'0de4       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data46             0x2028'0e00       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data47             0x2028'0e1c       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data48             0x2028'0e38       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data49             0x2028'0e54       0x34  Data  Gb  tiger_freertos.o [16]
+path_data51             0x2028'0e88       0x28  Data  Gb  tiger_freertos.o [16]
+path_data52             0x2028'0eb0       0x18  Data  Gb  tiger_freertos.o [16]
+path_data54             0x2028'0ec8       0x20  Data  Gb  tiger_freertos.o [16]
+path_data55             0x2028'0ee8       0x28  Data  Gb  tiger_freertos.o [16]
+path_data56             0x2028'0f10       0x28  Data  Gb  tiger_freertos.o [16]
+path_data57             0x2028'0f38       0x20  Data  Gb  tiger_freertos.o [16]
+path_data58             0x2028'0f58       0x3c  Data  Gb  tiger_freertos.o [16]
+path_data59             0x2028'0f94       0x20  Data  Gb  tiger_freertos.o [16]
+path_data60             0x2028'0fb4       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data61             0x2028'0fd0       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data62             0x2028'0fec       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data63             0x2028'1008       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data64             0x2028'1024       0x20  Data  Gb  tiger_freertos.o [16]
+path_data65             0x2028'1044       0x28  Data  Gb  tiger_freertos.o [16]
+path_data66             0x2028'106c       0x3c  Data  Gb  tiger_freertos.o [16]
+path_data67             0x2028'10a8       0x3c  Data  Gb  tiger_freertos.o [16]
+path_data68             0x2028'10e4       0x3c  Data  Gb  tiger_freertos.o [16]
+path_data69             0x2028'1120       0x3c  Data  Gb  tiger_freertos.o [16]
+path_data70             0x2028'115c       0x3c  Data  Gb  tiger_freertos.o [16]
+path_data71             0x2028'1198       0x3c  Data  Gb  tiger_freertos.o [16]
+path_data72             0x2028'11d4       0x20  Data  Gb  tiger_freertos.o [16]
+path_data73             0x2028'11f4       0x40  Data  Gb  tiger_freertos.o [16]
+path_data74             0x2028'1234       0x20  Data  Gb  tiger_freertos.o [16]
+path_data75             0x2028'1254       0x20  Data  Gb  tiger_freertos.o [16]
+path_data76             0x2028'1274       0x14  Data  Gb  tiger_freertos.o [16]
+path_data77             0x2028'1288       0x20  Data  Gb  tiger_freertos.o [16]
+path_data78             0x2028'12a8       0x58  Data  Gb  tiger_freertos.o [16]
+path_data79             0x2028'1300       0x58  Data  Gb  tiger_freertos.o [16]
+path_data8              0x2028'0100       0x64  Data  Gb  tiger_freertos.o [16]
+path_data80             0x2028'1358       0x58  Data  Gb  tiger_freertos.o [16]
+path_data81             0x2028'13b0       0x58  Data  Gb  tiger_freertos.o [16]
+path_data82             0x2028'1408       0x58  Data  Gb  tiger_freertos.o [16]
+path_data83             0x2028'1460       0x58  Data  Gb  tiger_freertos.o [16]
+path_data84             0x2028'14b8       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data85             0x2028'14d4       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data86             0x2028'14f0       0x1c  Data  Gb  tiger_freertos.o [16]
+path_data87             0x2028'150c      0x174  Data  Gb  tiger_freertos.o [16]
+path_data89             0x2028'1680       0x30  Data  Gb  tiger_freertos.o [16]
+path_data90             0x2028'16b0       0x30  Data  Gb  tiger_freertos.o [16]
+path_data91             0x2028'16e0       0x30  Data  Gb  tiger_freertos.o [16]
+path_data92             0x2028'1710       0x30  Data  Gb  tiger_freertos.o [16]
+path_data93             0x2028'1740       0x30  Data  Gb  tiger_freertos.o [16]
+path_data94             0x2028'1770       0x30  Data  Gb  tiger_freertos.o [16]
+path_data95             0x2028'17a0       0xa0  Data  Gb  tiger_freertos.o [16]
+path_data96             0x2028'1840       0x88  Data  Gb  tiger_freertos.o [16]
+pcInterruptPriorityRegisters
+                         0x800'2454        0x4  Data  Lc  port.o [12]
+printf                   0x800'53f1       0x28  Code  Gb  printf.o [21]
+program_tessellation     0x800'cee5      0x192  Code  Lc  vg_lite.o [3]
+prvAddCurrentTaskToDelayedList
+                         0x800'8ac1       0xb8  Code  Lc  tasks.o [9]
+prvAddNewTaskToReadyList
+                         0x800'8001       0xb2  Code  Lc  tasks.o [9]
+prvCheckForValidListAndQueue
+                         0x800'95d5       0x46  Code  Lc  timers.o [9]
+prvCheckTasksWaitingTermination
+                         0x800'8785       0x3e  Code  Lc  tasks.o [9]
+prvCopyDataFromQueue     0x800'9d83       0x36  Code  Lc  queue.o [9]
+prvCopyDataToQueue       0x800'9ce7       0x9c  Code  Lc  queue.o [9]
+prvCreateIdleTasks       0x800'80e9       0x58  Code  Lc  tasks.o [9]
+prvCreateTask            0x800'7e8d       0x6c  Code  Lc  tasks.o [9]
+prvDeleteTCB             0x800'87d1       0x12  Code  Lc  tasks.o [9]
+prvGetDisinheritPriorityAfterTimeout
+                         0x800'9cd1       0x16  Code  Lc  queue.o [9]
+prvGetNextExpireTime     0x800'93e9       0x28  Code  Lc  timers.o [9]
+prvHeapInit              0x800'8dbb       0x5c  Code  Lc  heap_4.o [1]
+prvIdleTask              0x800'8701       0x18  Code  Lc  tasks.o [9]
+prvInitialiseNewQueue    0x800'97b3       0x36  Code  Lc  queue.o [9]
+prvInitialiseNewTask     0x800'7f31       0xd0  Code  Lc  tasks.o [9]
+prvInitialiseTaskLists   0x800'8729       0x56  Code  Lc  tasks.o [9]
+prvInsertBlockIntoFreeList
+                         0x800'8e17       0x84  Code  Lc  heap_4.o [1]
+prvInsertTimerInActiveList
+                         0x800'9437       0x50  Code  Lc  timers.o [9]
+prvIsQueueEmpty          0x800'9e27       0x1c  Code  Lc  queue.o [9]
+prvIsQueueFull           0x800'9e43       0x1e  Code  Lc  queue.o [9]
+prvProcessExpiredTimer   0x800'9329       0x3e  Code  Lc  timers.o [9]
+prvProcessReceivedCommands
+                         0x800'9487      0x122  Code  Lc  timers.o [9]
+prvProcessTimerOrBlockTask
+                         0x800'9383       0x66  Code  Lc  timers.o [9]
+prvReloadTimer           0x800'9301       0x28  Code  Lc  timers.o [9]
+prvResetNextTaskUnblockTime
+                         0x800'87e3       0x26  Code  Lc  tasks.o [9]
+prvSampleTimeNow         0x800'9411       0x26  Code  Lc  timers.o [9]
+prvSampleTimeNow::xLastTime
+                        0x203b'88fc        0x4  Data  Lc  timers.o [9]
+prvSetupFPU              0x800'904b       0x16  Code  Lc  port.o [12]
+prvSwitchTimerLists      0x800'95a9       0x2c  Code  Lc  timers.o [9]
+prvTaskExitError         0x800'9029       0x22  Code  Lc  port.o [12]
+prvTimerTask             0x800'9369       0x1a  Code  Lc  timers.o [9]
+prvUnlockQueue           0x800'9db9       0x6e  Code  Lc  queue.o [9]
+push_call                0x800'c143       0xd2  Code  Gb  vg_lite.o [3]
+push_data                0x800'c345      0x142  Code  Gb  vg_lite.o [3]
+push_rectangle           0x800'c215      0x130  Code  Lc  vg_lite.o [3]
+push_stall               0x800'c487       0xf0  Code  Gb  vg_lite.o [3]
+push_state               0x800'bfcd       0xb8  Code  Gb  vg_lite.o [3]
+push_state_ptr           0x800'c085       0xbe  Code  Gb  vg_lite.o [3]
+putchar                  0x800'f271       0x20  Code  Gb  putchar.o [21]
+pvPortMalloc             0x800'8bad      0x18c  Code  Gb  heap_4.o [1]
+pvTaskIncrementMutexHeldCount
+                         0x800'8a81       0x12  Code  Gb  tasks.o [9]
+pxCurrentTCB            0x203b'85cc        0x4  Data  Gb  tasks.o [9]
+pxCurrentTimerList      0x203b'88ec        0x4  Data  Lc  timers.o [9]
+pxDelayedTaskList       0x203b'865c        0x4  Data  Lc  tasks.o [9]
+pxEnd                   0x203b'8574        0x4  Data  Lc  heap_4.o [1]
+pxOverflowDelayedTaskList
+                        0x203b'8660        0x4  Data  Lc  tasks.o [9]
+pxOverflowTimerList     0x203b'88f0        0x4  Data  Lc  timers.o [9]
+pxPortInitialiseStack    0x800'90f5       0x88  Code  Gb  port.o [12]
+pxReadyTasksLists       0x203b'85d0       0x64  Data  Lc  tasks.o [9]
+redraw                   0x800'add1       0x8a  Code  Lc  tiger_freertos.o [16]
+registerMemBase         0x2028'6134        0x4  Data  Lc  vg_lite_hal.o [15]
+registerMemBase         0x2028'6140        0x4  Data  Lc  vglite_support.o [16]
+rgb_to_l                 0x800'b9f5       0x4c  Code  Lc  vg_lite.o [3]
+s_DMAHandle             0x2038'6388      0x128  Data  Lc  fsl_dma.o [7]
+s_UsartAdapterBase       0x800'148c       0x38  Data  Lc  fsl_adapter_usart.o [18]
+s_cache64Clocks          0x800'1614        0x4  Data  Lc  fsl_cache.o [7]
+s_cache64polselBases     0x800'160c        0x8  Data  Lc  fsl_cache.o [7]
+s_context               0x203b'8900      0x824  Data  Gb  vg_lite.o [3]
+s_dcFbLcdifConfig        0x800'1374       0x1c  Data  Lc  display_support.o [16]
+s_dcFbLcdifHandle       0x2038'6344       0x24  Data  Lc  display_support.o [16]
+s_debugConsole          0x2038'6374       0x14  Data  Lc  fsl_debug_console.o [5]
+s_dmaBases               0x800'190c        0x8  Data  Lc  fsl_dma.o [7]
+s_dsiBases               0x800'2288        0x4  Data  Lc  fsl_mipi_dsi.o [7]
+s_dsiClocks              0x800'9672        0x2  Data  Lc  fsl_mipi_dsi.o [7]
+s_dsiHandle             0x2038'655c        0x4  Data  Lc  fsl_mipi_dsi.o [7]
+s_dsiIsr                0x2038'6560        0x4  Data  Lc  fsl_mipi_dsi.o [7]
+s_dsiResets              0x800'a532        0x2  Data  Lc  fsl_mipi_dsi.o [7]
+s_flexcommBaseAddrs      0x800'1a50       0x44  Data  Lc  fsl_flexcomm.o [7]
+s_flexcommClocks         0x800'1a94       0x24  Data  Lc  fsl_flexcomm.o [7]
+s_flexcommHandle        0x2038'64f4       0x44  Data  Lc  fsl_flexcomm.o [7]
+s_flexcommIrqHandler    0x2038'64b0       0x44  Data  Lc  fsl_flexcomm.o [7]
+s_flexcommResets         0x800'1ab8       0x24  Data  Lc  fsl_flexcomm.o [7]
+s_flexioHandle          0x2038'6538        0x8  Data  Lc  fsl_flexio.o [7]
+s_flexioIsr             0x2038'6548        0x8  Data  Lc  fsl_flexio.o [7]
+s_flexioType            0x2038'6540        0x8  Data  Lc  fsl_flexio.o [7]
+s_flexspiBases           0x800'1c8c        0x8  Data  Lc  fsl_flexspi.o [7]
+s_flexspiClock           0x800'1c94        0x4  Data  Lc  fsl_flexspi.o [7]
+s_flexspiHandle         0x2038'6550        0x8  Data  Lc  fsl_flexspi.o [7]
+s_flexspiIsr            0x2038'6558        0x4  Data  Lc  fsl_flexspi.o [7]
+s_frameBufferAddress     0x800'2cb0        0x8  Data  Lc  vglite_window.o [16]
+s_gpioClockName          0x800'1d78       0x10  Data  Lc  fsl_gpio.o [7]
+s_gpioResets             0x800'1d88       0x10  Data  Lc  fsl_gpio.o [7]
+s_hx8394Cmds             0x800'1ebc       0xa8  Data  Lc  fsl_hx8394.o [20]
+s_lcdifBases             0x800'2054        0x4  Data  Lc  fsl_lcdif.o [7]
+s_lcdifClocks            0x800'8baa        0x2  Data  Lc  fsl_lcdif.o [7]
+s_lcdifPixelFormatMap    0x800'11a8       0x20  Data  Lc  fsl_dc_fb_lcdif.o [20]
+s_lcdifResets            0x800'9026        0x2  Data  Lc  fsl_lcdif.o [7]
+s_reference             0x203b'923c        0x4  Data  Lc  vg_lite_kernel.o [2]
+s_smartdmaCallback      0x2038'6564        0x4  Data  Lc  fsl_smartdma.o [7]
+s_smartdmaCallbackParam
+                        0x2038'6568        0x4  Data  Lc  fsl_smartdma.o [7]
+scaleCount              0x203b'8890        0x4  Data  Lc  tiger_freertos.o [16]
+sec_hand                0x203b'9244        0x4  Data  Lc  xfail_s.o [21]
+set_render_target        0x800'c895      0x3be  Code  Gb  vg_lite.o [3]
+sinf                     0x800'e9d5        0x4  Code  Gb  cos_sin_tan_32.o [22]
+sleep                    0x800'e9f5       0x1c  Code  Lc  vg_lite_hal.o [15]
+soft_reset               0x800'e3bf       0x42  Code  Lc  vg_lite_kernel.o [2]
+split_node               0x800'eaf7       0x3e  Code  Lc  vg_lite_hal.o [15]
+stall                    0x800'c6b7       0x38  Code  Lc  vg_lite.o [3]
+strchr                   0x800'6319             Code  Gb  strchr.o [23]
+strlen                   0x800'6371             Code  Gb  strlen.o [23]
+submit                   0x800'c577      0x140  Code  Lc  vg_lite.o [3]
+submit_flag             0x203b'9124        0x4  Data  Gb  vg_lite.o [3]
+terminate_3rd            0x800'e161        0x6  Code  Lc  vg_lite_kernel.o [2]
+terminate_vglite         0x800'e109       0x58  Code  Lc  vg_lite_kernel.o [2]
+transform                0x800'c6ef      0x16c  Code  Gb  vg_lite.o [3]
+ucHeap                  0x2038'656c   0x3'2000  Data  Lc  heap_4.o [1]
+ucMaxSysCallPriority    0x203b'9248        0x1  Data  Lc  port.o [12]
+ulCriticalNesting       0x2028'0030        0x4  Data  Lc  port.o [12]
+ulMaxPRIGROUPValue      0x203b'8588        0x4  Data  Lc  port.o [12]
+ulSetInterruptMask       0x800'8f0d             Code  Gb  portasm.o [12]
+uxCurrentNumberOfTasks  0x203b'86a4        0x4  Data  Lc  tasks.o [9]
+uxDeletedTasksWaitingCleanUp
+                        0x203b'868c        0x4  Data  Lc  tasks.o [9]
+uxListRemove             0x800'8fff       0x28  Code  Gb  list.o [9]
+uxSchedulerSuspended    0x203b'86cc        0x4  Data  Lc  tasks.o [9]
+uxTaskGetNumberOfTasks   0x800'82e7        0x6  Code  Gb  tasks.o [9]
+uxTaskNumber            0x203b'86c0        0x4  Data  Lc  tasks.o [9]
+uxTopReadyPriority      0x203b'86ac        0x4  Data  Lc  tasks.o [9]
+uxTopUsedPriority       0x2028'0038        0x4  Data  Lc  tasks.o [9]
+vClearInterruptMask      0x800'8f23             Code  Gb  portasm.o [12]
+vListInitialise          0x800'8fa5       0x1e  Code  Gb  list.o [9]
+vListInitialiseItem      0x800'8fc3        0x6  Code  Gb  list.o [9]
+vListInsert              0x800'8fc9       0x36  Code  Gb  list.o [9]
+vPortEnterCritical       0x800'9075       0x18  Code  Gb  port.o [12]
+vPortExitCritical        0x800'908d       0x24  Code  Gb  port.o [12]
+vPortFree                0x800'8d39       0x82  Code  Gb  heap_4.o [1]
+vPortSVCHandler_C        0x800'90d1       0x24  Code  Gb  port.o [12]
+vPortSetupTimerInterrupt
+                         0x800'9675       0x34  Code  Wk  port.o [12]
+vPortValidateInterruptPriority
+                         0x800'9251       0x3c  Code  Gb  port.o [12]
+vPortYield               0x800'9061       0x12  Code  Gb  port.o [12]
+vQueueAddToRegistry      0x800'9e61       0x52  Code  Gb  queue.o [9]
+vQueueDelete             0x800'9cb3       0x1e  Code  Gb  queue.o [9]
+vQueueUnregisterQueue    0x800'9eb3       0x36  Code  Gb  queue.o [9]
+vQueueWaitForMessageRestricted
+                         0x800'9eed       0x4c  Code  Gb  queue.o [9]
+vRaisePrivilege          0x800'8ee7             Code  Gb  portasm.o [12]
+vRestoreContextOfFirstTask
+                         0x800'8ec1             Code  Gb  portasm.o [12]
+vStartFirstTask          0x800'8ef5             Code  Gb  portasm.o [12]
+vTaskDelay               0x800'80b3       0x36  Code  Gb  tasks.o [9]
+vTaskInternalSetTimeOutState
+                         0x800'8651       0x10  Code  Gb  tasks.o [9]
+vTaskMissedYield         0x800'86f9        0x8  Code  Gb  tasks.o [9]
+vTaskPlaceOnEventList    0x800'84e7       0x2a  Code  Gb  tasks.o [9]
+vTaskPlaceOnEventListRestricted
+                         0x800'8511       0x4e  Code  Gb  tasks.o [9]
+vTaskPriorityDisinheritAfterTimeout
+                         0x800'89ab       0xd6  Code  Gb  tasks.o [9]
+vTaskStartScheduler      0x800'8141       0x52  Code  Gb  tasks.o [9]
+vTaskSuspendAll          0x800'8195        0xc  Code  Gb  tasks.o [9]
+vTaskSwitchContext       0x800'847d       0x6a  Code  Gb  tasks.o [9]
+vg_lite_IRQHandler       0x800'ee7d       0x46  Code  Gb  vg_lite_hal.o [15]
+vg_lite_bus_error_handler
+                         0x800'f1a9        0x2  Code  Wk  vg_lite_hal.o [15]
+vg_lite_clear            0x800'cc61      0x26a  Code  Gb  vg_lite.o [3]
+vg_lite_clear_path       0x800'afa3      0x140  Code  Gb  vg_lite_path.o [3]
+vg_lite_close            0x800'd213      0x11a  Code  Gb  vg_lite.o [3]
+vg_lite_draw             0x800'b0e3      0x840  Code  Gb  vg_lite_path.o [3]
+vg_lite_exit             0x800'ef29       0x62  Code  Lc  vg_lite_hal.o [15]
+vg_lite_finish           0x800'd567       0xc2  Code  Gb  vg_lite.o [3]
+vg_lite_flush            0x800'd629       0xa4  Code  Gb  vg_lite.o [3]
+vg_lite_free             0x800'd369      0x11c  Code  Gb  vg_lite.o [3]
+vg_lite_get_product_info
+                         0x800'd4c3       0xa4  Code  Gb  vg_lite.o [3]
+vg_lite_get_register     0x800'd491       0x32  Code  Gb  vg_lite.o [3]
+vg_lite_hal_Status2Name
+                         0x800'eb89       0x82  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_allocate     0x800'ea97       0x20  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_allocate_contiguous
+                         0x800'ec0b      0x102  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_barrier      0x800'ead5        0x6  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_deinitialize
+                         0x800'eae3       0x14  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_delay        0x800'eac9        0xc  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_free         0x800'eab7       0x12  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_free_contiguous
+                         0x800'ed0d       0xd2  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_free_os_heap
+                         0x800'eddf       0x50  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_initialize   0x800'eadb        0x8  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_map          0x800'ef17        0xa  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_map_memory   0x800'ee6d        0xa  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_memory_export
+                         0x800'ef11        0x6  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_operation_cache
+                         0x800'ef23        0x6  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_peek         0x800'ee2f        0xc  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_poke         0x800'ee3b        0xc  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_print        0x800'eb35       0x2a  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_print::buffer
+                        0x203b'913c       0x80  Data  Lc  vg_lite_hal.o [15]
+vg_lite_hal_query_mem    0x800'ee47       0x26  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_trace        0x800'eb5f       0x2a  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_trace::buffer
+                        0x203b'91bc       0x80  Data  Lc  vg_lite_hal.o [15]
+vg_lite_hal_unmap        0x800'ef21        0x2  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_unmap_memory
+                         0x800'ee77        0x6  Code  Gb  vg_lite_hal.o [15]
+vg_lite_hal_wait_interrupt
+                         0x800'eec3       0x48  Code  Gb  vg_lite_hal.o [15]
+vg_lite_identity         0x800'd9ad       0x4c  Code  Gb  vg_lite_matrix.o [3]
+vg_lite_init             0x800'd077      0x19c  Code  Gb  vg_lite.o [3]
+vg_lite_init             0x800'ef8b      0x16a  Code  Lc  vg_lite_hal.o [15]
+vg_lite_init_mem         0x800'ea11       0x3e  Code  Gb  vg_lite_hal.o [15]
+vg_lite_kernel           0x800'e401       0xe4  Code  Gb  vg_lite_kernel.o [2]
+vg_lite_kernel_vidmem_allocate
+                         0x800'e17b       0x66  Code  Lc  vg_lite_kernel.o [2]
+vg_lite_kernel_vidmem_allocate::__FUNCTION__
+                         0x800'2a3c       0x20  Data  Lc  vg_lite_kernel.o [2]
+vg_lite_kernel_vidmem_free
+                         0x800'e1e1       0x12  Code  Lc  vg_lite_kernel.o [2]
+vg_lite_os_free          0x800'e4f1        0xc  Code  Gb  vg_lite_os.o [14]
+vg_lite_os_malloc        0x800'e4e5        0xc  Code  Gb  vg_lite_os.o [14]
+vg_lite_rotate           0x800'db39       0xcc  Code  Gb  vg_lite_matrix.o [3]
+vg_lite_scale            0x800'dadf       0x5a  Code  Gb  vg_lite_matrix.o [3]
+vg_lite_set_command_buffer_size
+                         0x800'd32d       0x22  Code  Gb  vg_lite.o [3]
+vg_lite_set_gpu_execute_state
+                         0x800'ea8b        0xc  Code  Gb  vg_lite_hal.o [15]
+vg_lite_translate        0x800'da85       0x5a  Code  Gb  vg_lite_matrix.o [3]
+vglite_heap             0x2028'62c0  0x10'0000  Data  Gb  tiger_freertos.o [16]
+vglite_heap_base        0x2028'60f8        0x4  Data  Gb  tiger_freertos.o [16]
+vglite_heap_size        0x2028'60fc        0x4  Data  Gb  tiger_freertos.o [16]
+vglite_task              0x800'ae69       0x8a  Code  Lc  tiger_freertos.o [16]
+video_format_to_vglite   0x800'd6f9       0x88  Code  Lc  vglite_window.o [16]
+vsnprintf                0x800'f16d       0x3c  Code  Gb  vsnprint.o [21]
+window                  0x203b'86d0      0x1bc  Data  Lc  tiger_freertos.o [16]
+xActiveTimerList1       0x203b'88c4       0x14  Data  Lc  timers.o [9]
+xActiveTimerList2       0x203b'88d8       0x14  Data  Lc  timers.o [9]
+xDelayedTaskList1       0x203b'8634       0x14  Data  Lc  tasks.o [9]
+xDelayedTaskList2       0x203b'8648       0x14  Data  Lc  tasks.o [9]
+xFreeBytesRemaining     0x203b'8578        0x4  Data  Lc  heap_4.o [1]
+xHeapStructSize          0x800'2450        0x4  Data  Lc  heap_4.o [1]
+xIdleTaskHandles        0x203b'86c8        0x4  Data  Lc  tasks.o [9]
+xMinimumEverFreeBytesRemaining
+                        0x203b'857c        0x4  Data  Lc  heap_4.o [1]
+xNextTaskUnblockTime    0x203b'86c4        0x4  Data  Lc  tasks.o [9]
+xNumOfOverflows         0x203b'86bc        0x4  Data  Lc  tasks.o [9]
+xNumberOfSuccessfulAllocations
+                        0x203b'8580        0x4  Data  Lc  heap_4.o [1]
+xNumberOfSuccessfulFrees
+                        0x203b'8584        0x4  Data  Lc  heap_4.o [1]
+xPendedTicks            0x203b'86b4        0x4  Data  Lc  tasks.o [9]
+xPendingReadyList       0x203b'8664       0x14  Data  Lc  tasks.o [9]
+xPortStartScheduler      0x800'917d       0xd2  Code  Gb  port.o [12]
+xQueueCreateCountingSemaphore
+                         0x800'97e9       0x32  Code  Gb  queue.o [9]
+xQueueGenericCreate      0x800'9751       0x62  Code  Gb  queue.o [9]
+xQueueGenericReset       0x800'96a9       0xa8  Code  Gb  queue.o [9]
+xQueueGenericSend        0x800'981b      0x154  Code  Gb  queue.o [9]
+xQueueGiveFromISR        0x800'996f       0xbe  Code  Gb  queue.o [9]
+xQueueReceive            0x800'9a2d      0x130  Code  Gb  queue.o [9]
+xQueueRegistry          0x203b'858c       0x40  Data  Gb  queue.o [9]
+xQueueSemaphoreTake      0x800'9b5d      0x156  Code  Gb  queue.o [9]
+xSchedulerRunning       0x203b'86b0        0x4  Data  Lc  tasks.o [9]
+xStart                  0x203b'856c        0x8  Data  Lc  heap_4.o [1]
+xSuspendedTaskList      0x203b'8690       0x14  Data  Lc  tasks.o [9]
+xTaskCheckForTimeOut     0x800'8661       0x98  Code  Gb  tasks.o [9]
+xTaskCreate              0x800'7ef9       0x38  Code  Gb  tasks.o [9]
+xTaskGetSchedulerState   0x800'8809       0x20  Code  Gb  tasks.o [9]
+xTaskGetTickCount        0x800'82df        0x8  Code  Gb  tasks.o [9]
+xTaskIncrementTick       0x800'8305      0x164  Code  Gb  tasks.o [9]
+xTaskPriorityDisinherit
+                         0x800'8901       0xaa  Code  Gb  tasks.o [9]
+xTaskPriorityInherit     0x800'882d       0xd4  Code  Gb  tasks.o [9]
+xTaskRemoveFromEventList
+                         0x800'855f       0xea  Code  Gb  tasks.o [9]
+xTaskResumeAll           0x800'81a1      0x13e  Code  Gb  tasks.o [9]
+xTasksWaitingTermination
+                        0x203b'8678       0x14  Data  Lc  tasks.o [9]
+xTickCount              0x203b'86a8        0x4  Data  Lc  tasks.o [9]
+xTimerCreateTimerTask    0x800'92c5       0x3c  Code  Gb  timers.o [9]
+xTimerQueue             0x203b'88f4        0x4  Data  Lc  timers.o [9]
+xTimerTaskHandle        0x203b'88f8        0x4  Data  Lc  timers.o [9]
+xYieldPendings          0x203b'86b8        0x4  Data  Lc  tasks.o [9]
+zoomOut                 0x203b'888c        0x4  Data  Lc  tiger_freertos.o [16]
+
+
+[1] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\MemMang_10380518981446194715.dir
+[2] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLiteKernel_13338039458058586450.dir
+[3] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\VGLite_14793736289887400244.dir
+[4] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\board_15934270115374689736.dir
+[5] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\debug_console_lite_10650399420407185188.dir
+[6] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\device_14273152114726608622.dir
+[7] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\drivers_4306295370633009451.dir
+[8] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\flash_config_11780879271113353576.dir
+[9] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\freertos-kernel_2571192866384875837.dir
+[10] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\iar_9818710279374767856.dir
+[11] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\lcdc_13512233312242673943.dir
+[12] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\non_secure_6644716396771385663.dir
+[13] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\rt500_16774158595723956157.dir
+[14] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\rtos_16310905901155519592.dir
+[15] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\rtos_757591685339757455.dir
+[16] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\source_5634686896477721948.dir
+[17] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\str_17904375976831631751.dir
+[18] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\uart_2732247187628865378.dir
+[19] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\utilities_9832829787270487890.dir
+[20] = C:\FreeRTOS\SDK_25_12_00_EVK-MIMXRT595\boards\evkmimxrt595\vglite_examples\tiger_freertos\cm33\iar\flash_debug\obj\video_695788668959872874.dir
+[21] = dl7M_tln.a
+[22] = m7M_tls.a
+[23] = rt7M_tl.a
+[24] = shb_l.a
+
+     51'189 bytes of readonly  code memory
+        364 bytes of readwrite code memory
+     21'352 bytes of readonly  data memory
+  1'283'282 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

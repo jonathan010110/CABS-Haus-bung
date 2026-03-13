@@ -1,0 +1,14 @@
+C:\CABS Hausübung\map-file parser\bin\Debug\net10.0\MapFileParser.exe
+C:\CABS Hausübung\map-file parser\bin\Debug\net10.0\MapFileParser.deps.json
+C:\CABS Hausübung\map-file parser\bin\Debug\net10.0\MapFileParser.runtimeconfig.json
+C:\CABS Hausübung\map-file parser\bin\Debug\net10.0\MapFileParser.dll
+C:\CABS Hausübung\map-file parser\bin\Debug\net10.0\MapFileParser.pdb
+C:\CABS Hausübung\map-file parser\obj\Debug\net10.0\MapFileParser.GeneratedMSBuildEditorConfig.editorconfig
+C:\CABS Hausübung\map-file parser\obj\Debug\net10.0\MapFileParser.AssemblyInfoInputs.cache
+C:\CABS Hausübung\map-file parser\obj\Debug\net10.0\MapFileParser.AssemblyInfo.cs
+C:\CABS Hausübung\map-file parser\obj\Debug\net10.0\MapFileParser.csproj.CoreCompileInputs.cache
+C:\CABS Hausübung\map-file parser\obj\Debug\net10.0\MapFileParser.dll
+C:\CABS Hausübung\map-file parser\obj\Debug\net10.0\refint\MapFileParser.dll
+C:\CABS Hausübung\map-file parser\obj\Debug\net10.0\MapFileParser.pdb
+C:\CABS Hausübung\map-file parser\obj\Debug\net10.0\MapFileParser.genruntimeconfig.cache
+C:\CABS Hausübung\map-file parser\obj\Debug\net10.0\ref\MapFileParser.dll
